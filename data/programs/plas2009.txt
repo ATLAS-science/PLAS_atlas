@@ -1,0 +1,17 @@
+# PLAS 2009 (4th PLAS), held with PLDI 2009
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Stephen Chong {Stephen Chong Dblpbdxchje} [organizer]; David A. Naumann {David A. Naumann Dblpdjxcdbj} [organizer]
+@session Papers | 
+Language-based security on Android | Avik Chaudhuri {Avik Chaudhuri Dblpijxbged}
+ActionScript bytecode verification with co-logic programming | Brian W. DeVries {Brian W. DeVries Dblpchxhhjg}; Gopal Gupta {Gopal Gupta Dblpgxgopalgupta}; Kevin W. Hamlen {Kevin W. Hamlen Dblpgaxbeaa}; Scott Moore {Scott Moore Dblpahxfhedyb}; Meera Sridhar {Meera Sridhar Dblphexhhdb}
+Encoding information flow in Aura | Limin Jia {Limin Jia Dblpijxbgbyb}; Steve Zdancewic {Steve Zdancewic Dblpjjxdedh}
+On PDG-based noninterference and its modular proof | Daniel Wasserrab {Daniel Wasserrab Dblphgxdeab}; Denis Lohner {Denis Lohner Dblpccxhhjg}; Gregor Snelting {Gregor Snelting Dblpsxgregorsnelting}
+Catch me if you can: permissive yet secure error handling | Aslan Askarov {Aslan Askarov Dblpcexcbjh}; Andrei Sabelfeld {Andrei Sabelfeld Dblpsxandreisabelfeld}
+A weakest precondition approach to active attacks analysis | Musard Balliu {Musard Balliu Dblpcfxhhjg}; Isabella Mastroeni {Isabella Mastroeni Dblpcfxfjee}
+Measuring channel capacity to distinguish undue influence | James Newsome {James Newsome Dblpdaxecfi}; Stephen McCamant {Stephen McCamant Dblpcjxeijj}; Dawn Song {Dawn Song Dblpsxdxsong}
+An implementation and semantics for transactional memory introspection in Haskell | Arnar Birgisson {Arnar Birgisson Dblpidxcfae}; Úlfar Erlingsson {Úlfar Erlingsson Dblpexuerlingsson}
+Flow-sensitive semantics for dynamic information flow policies | Niklas Broberg {Niklas Broberg Dblpffxbhjd}; David Sands {David Sands Dblpsxdavidsands}
+Efficient purely-dynamic information flow analysis | Thomas H. Austin {Thomas H. Austin Dblpcjxhhjg}; Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}
+A language for information flow: dynamic tracking in multiple interdependent dimensions | Avraham Shinnar {Avraham Shinnar Dblpbcxfajg}; Marco Pistoia {Marco Pistoia Dblppxmarcopistoia}; Anindya Banerjee {Anindya Banerjee Dblpgfxbjca}

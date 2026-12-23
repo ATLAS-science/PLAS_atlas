@@ -1,0 +1,19 @@
+# PLAS 2008 (3rd PLAS), held with PLDI 2008
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Úlfar Erlingsson {Úlfar Erlingsson Dblpexuerlingsson} [organizer]; Marco Pistoia {Marco Pistoia Dblppxmarcopistoia} [organizer]
+@session Papers | 
+Simulating midlet's security claims with automata modulo theory | Fabio Massacci {Fabio Massacci Dblpfjxgbef}; Ida Sri Rejeki Siahaan {Ida Sri Rejeki Siahaan Dblpcabxibdf}
+Aspect-oriented in-lined reference monitors | Kevin W. Hamlen {Kevin W. Hamlen Dblpgaxbeaa}; Micah Jones {Micah Jones Dblpjjxefia}
+Verified enforcement of stateful information release policies | Nikhil Swamy {Nikhil Swamy Dblpbbxffgi}; Michael Hicks {Michael Hicks Dblphxmichaelwhicks}
+A compiler-based infrastructure for software-protection | Clifford Liem {Clifford Liem Dblpahxgfie}; Yuan Xiang Gu {Yuan Xiang Gu Dblpcgxeiea}; Harold Johnson {Harold Johnson Dblpjexgajc}
+A security domain model to assess software for exploitable covert channels | Alan B. Shaffer {Alan B. Shaffer Dblpdbxdfad}; Mikhail Auguston {Mikhail Auguston Dblpaxmauguston}; Cynthia E. Irvine {Cynthia E. Irvine Dblpdbxfdjb}; Timothy E. Levin {Timothy E. Levin Dblpcjxhfe}
+Static path conditions for Java | Christian Hammer {Christian Hammer Dblphxchristianhammerb}; Rüdiger Schaade {Rüdiger Schaade Dblpbexdffa}; Gregor Snelting {Gregor Snelting Dblpsxgregorsnelting}
+Resource bound analysis for database queries | James Cheney {James Cheney Dblpjgxdcfd}; Morten Dahl {Morten Dahl Dblpgfxbeaf}
+Evaluating the cost reduction of static code analysis for software security | Dejan Baca {Dejan Baca Dblpjixdigg}; Bengt Carlsson {Bengt Carlsson Dblpcjxffgj}; Lars Lundberg {Lars Lundberg Dblpfixdfg}
+A type system for data-flow integrity on windows vista | Avik Chaudhuri {Avik Chaudhuri Dblpijxbged}; Prasad Naldurg {Prasad Naldurg Dblpjaxeeae}; Sriram K. Rajamani {Sriram K. Rajamani Dblprxsriramkrajamani}
+Dominator-tree analysis for distributed authorization | Miranda Mowbray {Miranda Mowbray Dblpgexecid}; Antonio Lain {Antonio Lain Dblphhxbbhf}
+Information flow security of multi-threaded distributed programs | Riccardo Focardi {Riccardo Focardi Dblpfxriccardofocardi}; Matteo Centenaro {Matteo Centenaro Dblpdgxfgdf}
+Securing nonintrusive web encryption through information flow | Lantian Zheng {Lantian Zheng Dblpjfxdfje}; Andrew C. Myers {Andrew C. Myers Dblpmxandrewcmyers}
+Lagrange multipliers and maximum information leakage in different observational models | Pasquale Malacaria {Pasquale Malacaria Dblpaaxbgbe}; Han Chen {Han Chen Dblpacxchce}

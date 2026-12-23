@@ -1,0 +1,14 @@
+# PLAS 2020 (15th PLAS), held with CCS 2020
+# source: https://dblp.org/db/conf/ccs/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Alley Stoughton {Alley Stoughton Dblpdhxeac} [organizer]; Marco Vassena {Marco Vassena Dblpbifxgchc} [organizer]
+@session Papers | 
+From Verified Compilation to Secure Compilation: a Semantic Approach | Sandrine Blazy {Sandrine Blazy Dblpbxsandrineblazy}
+Short Paper: Secure Multiparty Logic Programming | Alisa Pankova {Alisa Pankova Dblpbbhxiaba}; Joosep Jääger {Joosep Jääger Dblpchgxffjc}
+Short Paper: Probabilistically Almost-Oblivious Computation | Ian Sweet {Ian Sweet Dblpcbaxceig}; David Darais {David Darais Dblpbaxigfg}; Michael Hicks {Michael Hicks Dblphxmichaelwhicks}
+Short Paper: Weak Runtime-Irrelevant Typing for Security | Matthías Páll Gissurarson {Matthías Páll Gissurarson Dblpcdbxfbed}; Agustín Mista {Agustín Mista Dblpcahxjfbg}
+Short Paper: Modular Black-box Runtime Verification of Security Protocols | Kevin Morio {Kevin Morio Dblpcghxjeic}; Dennis Jackson {Dennis Jackson Dblpcecxdcee}; Marco Vassena {Marco Vassena Dblpbifxgchc}; Robert Künnemann {Robert Künnemann Dblpijxbbche}
+How APIs Are Both the Illness and the Cure: The Software Heterogeneity Problem in Modern Web Applications | Jean Yang {Jean Yang Dblpcjxbjjayb}
+Automatic Discovery and Synthesis of Checksum Algorithms from Binary Data Samples | Lauren Labell {Lauren Labell Dblpdbcxhjac}; Jared Chandler {Jared Chandler Dblpcgdxdaca}; Kathleen Fisher {Kathleen Fisher Dblpidxfjig}
+Short Paper: Blockcheck the Typechain | Sergio Benitez {Sergio Benitez Dblpcbjxjabg}; Jonathan Cogan {Jonathan Cogan Dblpcchxdeac}; Alejandro Russo {Alejandro Russo Dblpeixffde}

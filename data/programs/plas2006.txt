@@ -1,0 +1,17 @@
+# PLAS 2006 (1st PLAS), held with PLDI 2006
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Vugranam C. Sreedhar {Vugranam C. Sreedhar Dblpsxvugranamcsreedhar} [organizer]; Steve Zdancewic {Steve Zdancewic Dblpjjxdedh} [organizer]
+@session Papers | 
+Object capabilities for security | David A. Wagner {David A. Wagner Dblpecxfgcg}
+Applying flow-sensitive CQUAL to verify MINIX authorization check placement | Timothy Fraser {Timothy Fraser Dblpbcxeibg}; Nick L. Petroni Jr. {Nick L. Petroni Jr. Dblpgexcgbc}; William A. Arbaugh {William A. Arbaugh Dblpaxwilliamaarbaugh}
+Certified In-lined Reference Monitoring on .NET | Kevin W. Hamlen {Kevin W. Hamlen Dblpgaxbeaa}; Greg Morrisett {Greg Morrisett Dblpmxjgmorrisett}; Fred B. Schneider {Fred B. Schneider Dblpsxfredbschneider}
+Combining type-based analysis and model checking for finding counterexamples against non-interference | Hiroshi Unno {Hiroshi Unno Dblpcexgafi}; Naoki Kobayashi {Naoki Kobayashi Dblpkxnaokikobayashi}; Akinori Yonezawa {Akinori Yonezawa Dblpyxakinoriyonezawa}
+Precise alias analysis for static detection of web application vulnerabilities | Nenad Jovanovic {Nenad Jovanovic Dblpgexfcgd}; Christopher Kruegel {Christopher Kruegel Dblpkxchristopherkruegel}; Engin Kirda {Engin Kirda Dblpkxenginkirda}
+Specifying distributed trust management in LolliMon | Jeff Polakow {Jeff Polakow Dblppxjeffpolakow}; Christian Skalka {Christian Skalka Dblpahxdiic}
+A microkernel virtual machine: : building security with clear interfaces | Xiaoqi Lu {Xiaoqi Lu Dblpicxdcjd}; Scott F. Smith {Scott F. Smith Dblpsxscottfsmith}
+Empirical relation between coupling and attackability in software systems: : a case study on DOS | Michael Yanguo Liu {Michael Yanguo Liu Dblpdjxfhih}; Issa Traoré {Issa Traoré Dblpbaxbhbb}
+Trusted declassification: : high-level policy for a security-typed language | Boniface Hicks {Boniface Hicks Dblpbgxgcg}; Dave King {Dave King Dblpkxdavekingc}; Patrick D. McDaniel {Patrick D. McDaniel Dblpmxpatrickdrewmcdaniel}; Michael Hicks {Michael Hicks Dblphxmichaelwhicks}
+Refactoring programs to secure information flows | Scott F. Smith {Scott F. Smith Dblpsxscottfsmith}; Mark Thober {Mark Thober Dblphbxehgj}
+Efficient type inference for secure information flow | Katia Hristova {Katia Hristova Dblpbfxgedd}; Tom Rothamel {Tom Rothamel Dblpacxeddh}; Yanhong A. Liu {Yanhong A. Liu Dblpabxdjic}; Scott D. Stoller {Scott D. Stoller Dblpajxghih}

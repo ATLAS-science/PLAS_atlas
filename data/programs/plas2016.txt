@@ -1,0 +1,19 @@
+# PLAS 2016 (11th PLAS), held with CCS 2016
+# source: https://dblp.org/db/conf/ccs/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Toby C. Murray {Toby C. Murray Dblpdbxgcij} [organizer]; Deian Stefan {Deian Stefan Dblpjbxgbbi} [organizer]
+@session Papers | 
+Flow: Abstract Interpretation of JavaScript for Type Checking and Beyond | Avik Chaudhuri {Avik Chaudhuri Dblpijxbged}
+Static Detection of User-specified Security Vulnerabilities in Client-side JavaScript | Jens Nicolay {Jens Nicolay Dblpicxbaeae}; Valentijn Spruyt {Valentijn Spruyt Dblpcbjxjaaj}; Coen De Roover {Coen De Roover Dblphdxfggg}
+On Formalizing Information-Flow Control Libraries | Marco Vassena {Marco Vassena Dblpbifxgchc}; Alejandro Russo {Alejandro Russo Dblpeixffde}
+Future-dependent Flow Policies with Prophetic Variables | Ximeng Li {Ximeng Li Dblpigxhjjdyb}; Flemming Nielson {Flemming Nielson Dblpnxflemmingnielson}; Hanne Riis Nielson {Hanne Riis Nielson Dblpnxhanneriisnielson}
+In-Depth Enforcement of Dynamic Integrity Taint Analysis | Sepehr Amir-Mohammadian {Sepehr Amir-Mohammadian Dblpbdexibcj}; Christian Skalka {Christian Skalka Dblpahxdiic}
+JSPChecker: Static Detection of Context-Sensitive Cross-Site Scripting Flaws in Legacy Web Applications | Antonín Steinhauser {Antonín Steinhauser Dblpbedxehej}; François Gauthier {François Gauthier Dblpgfxjgbcyb}
+Short Paper: Rusty Types for Solid Safety | Sergio Benitez {Sergio Benitez Dblpcbjxjabg}
+Short Paper: Bounding Information Leakage Using Implication Graph | Ziyuan Meng {Ziyuan Meng Dblpbefxghgh}
+Short Paper: Dynamic leakage: A Need for a New Quantitative Information Flow Measure | Nataliia Bielova {Nataliia Bielova Dblpifxbfa}
+Verified Secure Implementations for the HTTPS Ecosystem: Invited Talk | Cédric Fournet {Cédric Fournet Dblpfxcedricfournet}
+Formal Verification of Smart Contracts: Short Paper | Karthikeyan Bhargavan {Karthikeyan Bhargavan Dblpiaxdfad}; Antoine Delignat-Lavaud {Antoine Delignat-Lavaud Dblpbcbxbbbd}; Cédric Fournet {Cédric Fournet Dblpfxcedricfournet}; Anitha Gollamudi {Anitha Gollamudi Dblpbihxjhgb}; Georges Gonthier {Georges Gonthier Dblpeaxdjbc}; Nadim Kobeissi {Nadim Kobeissi Dblpbdbxggjg}; Natalia Kulatova {Natalia Kulatova Dblpcbjxjacg}; Aseem Rastogi {Aseem Rastogi Dblpibxbaiaj}; Thomas Sibut-Pinote {Thomas Sibut-Pinote Dblpbehxeebj}; Nikhil Swamy {Nikhil Swamy Dblpbbxffgi}; Santiago Zanella-Béguelin {Santiago Zanella-Béguelin Dblphaxccaa}
+Automatic Trigger Generation for Rule-based Smart Homes | Chandrakana Nandi {Chandrakana Nandi Dblpbfhxicea}; Michael D. Ernst {Michael D. Ernst Dblpexmdernst}
+Short Paper: Superhacks: Exploring and Preventing Vulnerabilities in Browser Binding Code | Fraser Brown {Fraser Brown Dblpbhhxifja}

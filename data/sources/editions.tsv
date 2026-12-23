@@ -1,0 +1,17 @@
+# One row per edition of PLAS. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2006	1	pldi	June 10, 2006	Ottawa, Canada	https://dblp.org/db/conf/pldi/
+2	2007	2	pldi	June 14, 2007	San Diego, CA, USA	https://dblp.org/db/conf/pldi/
+3	2008	3	pldi	June 8, 2008	Tucson, AZ, USA	https://dblp.org/db/conf/pldi/
+4	2009	4	pldi	June 15-21, 2009	Dublin, Ireland	https://dblp.org/db/conf/pldi/
+5	2010	5	pldi	June 10, 2010	Toronto, Canada	https://dblp.org/db/conf/pldi/
+6	2011	6	pldi	June 5, 2011	San Jose, CA, USA	https://dblp.org/db/conf/pldi/
+7	2012	7	pldi	June 15, 2012	Beijing, China	https://dblp.org/db/conf/pldi/
+8	2013	8	pldi	June 20, 2013	Seattle, WA, USA	https://dblp.org/db/conf/pldi/
+9	2014	9	ecoop	July 29, 2014	Uppsala, Sweden	https://dblp.org/db/conf/ecoop/
+10	2015	10	ecoop	July 4-10, 2015	Prague, Czech Republic	https://dblp.org/db/conf/ecoop/
+11	2016	11	ccs	October 24, 2016	Vienna, Austria	https://dblp.org/db/conf/ccs/
+12	2017	12	ccs	October 30, 2017	Dallas, TX, USA	https://dblp.org/db/conf/ccs/
+13	2018	13	ccs	October 15-19, 2018	Toronto, Canada	https://dblp.org/db/conf/ccs/
+14	2019	14	ccs	November 11-15, 2019	London, UK	https://dblp.org/db/conf/ccs/
+15	2020	15	ccs	November 13, 2020	online	https://dblp.org/db/conf/ccs/

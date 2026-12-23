@@ -1,0 +1,16 @@
+# PLAS 2017 (12th PLAS), held with CCS 2017
+# source: https://dblp.org/db/conf/ccs/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Languages for Oblivious Computation | Michael Hicks {Michael Hicks Dblphxmichaelwhicks}
+CFG Construction Soundness in Control-Flow Integrity | Gang Tan {Gang Tan Dblpjbxgcag}; Trent Jaeger {Trent Jaeger Dblpefxfhg}
+Using Precise Taint Tracking for Auto-sanitization | Tejas Saoji {Tejas Saoji Dblpcbjxjahb}; Thomas H. Austin {Thomas H. Austin Dblpcjxhhjg}; Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}
+Modular Synthesis of Heap Exploits | Dusan Repel {Dusan Repel Dblpbeixaabc}; Johannes Kinder {Johannes Kinder Dblphexdhia}; Lorenzo Cavallaro {Lorenzo Cavallaro Dblpjfxfbgc}
+Compiler Optimizations with Retrofitting Transformations: Is there a Semantic Mismatch? | Jay P. Lim {Jay P. Lim Dblpcbjxjaij}; Vinod Ganapathy {Vinod Ganapathy Dblpegxbihj}; Santosh Nagarakatte {Santosh Nagarakatte Dblpfhxbhdf}
+Short Paper: Towards Information Flow Reasoning about Real-World C Code | Samuel Grütter {Samuel Grütter Dblpbhhxiafa}; Toby C. Murray {Toby C. Murray Dblpdbxgcij}
+Annotated Multisemantics To Prove Non-Interference Analyses | Gurvan Cabon {Gurvan Cabon Dblpbjaxefac}; Alan Schmitt {Alan Schmitt Dblpdgxfjdc}
+Design-time Quantification of Integrity in Cyber-physical Systems | Eric Rothstein Morris {Eric Rothstein Morris Dblpbhhxhcif}; Carlos G. Murguia {Carlos G. Murguia Dblpbdbxcgbc}; Martín Ochoa {Martín Ochoa Dblpbfxjhcj}
+Authorization Contracts | Stephen Chong {Stephen Chong Dblpbdxchje}
+Encoding DCC in Haskell | Maximilian Algehed {Maximilian Algehed Dblpcacxjhag}; Alejandro Russo {Alejandro Russo Dblpeixffde}
+A Sequent Calculus for Counterfactual Reasoning | McKenna McCall {McKenna McCall Dblpcbjxjafj}; Lay Kuan Loh {Lay Kuan Loh Dblpbgexgcea}; Limin Jia {Limin Jia Dblpijxbgbyb}
+Simplicity: A New Language for Blockchains | Russell O'Connor {Russell O'Connor Dblpfjxghdd}

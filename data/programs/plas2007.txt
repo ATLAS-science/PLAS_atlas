@@ -1,0 +1,19 @@
+# PLAS 2007 (2nd PLAS), held with PLDI 2007
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Michael W. Hicks {Michael Hicks Dblphxmichaelwhicks} [organizer]
+@session Papers | 
+Jifclipse: development tools for security-typed languages | Boniface Hicks {Boniface Hicks Dblpbgxgcg}; Dave King {Dave King Dblpkxdavekingc}; Patrick D. McDaniel {Patrick D. McDaniel Dblpmxpatrickdrewmcdaniel}
+Improving usability of information flow security in java | Scott F. Smith {Scott F. Smith Dblpsxscottfsmith}; Mark Thober {Mark Thober Dblphbxehgj}
+A domain-specific programming language for secure multiparty computation | Janus Dam Nielsen {Janus Dam Nielsen Dblphjxbcc}; Michael I. Schwartzbach {Michael I. Schwartzbach Dblpsxmichaelischwartzbach}
+Quantitative analysis of leakage for multi-threaded programs | Han Chen {Han Chen Dblpacxchce}; Pasquale Malacaria {Pasquale Malacaria Dblpaaxbgbe}
+A simulation-based proof technique for dynamic information flow | Stephen McCamant {Stephen McCamant Dblpcjxeijj}; Michael D. Ernst {Michael D. Ernst Dblpexmdernst}
+Cautious virus detection in the extreme | John Case {John Case Dblpcxjohncase}; Samuel E. Moelius {Samuel E. Moelius Dblpijxdjeh}
+Localized delimited release: combining the what and where dimensions of information release | Aslan Askarov {Aslan Askarov Dblpcexcbjh}; Andrei Sabelfeld {Andrei Sabelfeld Dblpsxandreisabelfeld}
+Towards a logical account of declassification | Anindya Banerjee {Anindya Banerjee Dblpgfxbjca}; David A. Naumann {David A. Naumann Dblpdjxcdbj}; Stan Rosenberg {Stan Rosenberg Dblphcxjgd}
+Fast probabilistic simulation, nontermination, and secure information flow | Geoffrey Smith {Geoffrey Smith Dblpdgxceha}; Rafael Alpízar {Rafael Alpízar Dblpbfxeeeb}
+Informal presentation: a trust management perspective on managing policy updates in security-typed languages | Sruthi Bandhakavi {Sruthi Bandhakavi Dblpbbxfe}; William H. Winsborough {William H. Winsborough Dblpefxgibi}; Marianne Winslett {Marianne Winslett Dblpwxmariannewinslett}
+Large-scale analysis of format string vulnerabilities in Debian Linux | Karl Chen {Karl Chen Dblpaexchaf}; David A. Wagner {David A. Wagner Dblpecxfgcg}
+Guarded models for intrusion detection | Hassen Saïdi {Hassen Saïdi Dblpedxgjb}
+Using web application construction frameworks to protect against code injection attacks | V. Benjamin Livshits {V. Benjamin Livshits Dblpegxcjce}; Úlfar Erlingsson {Úlfar Erlingsson Dblpexuerlingsson}

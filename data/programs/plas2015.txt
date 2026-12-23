@@ -1,0 +1,13 @@
+# PLAS 2015 (10th PLAS), held with ECOOP 2015
+# source: https://dblp.org/db/conf/ecoop/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Michael Clarkson {Michael Clarkson Dblpbghxgbed} [organizer]; Limin Jia {Limin Jia Dblpijxbgb} [organizer]
+@session Papers | 
+Micro-Policies: Formally Verified, Tag-Based Security Monitors | Catalin Hritcu {Catalin Hritcu Dblpajxccib}
+Swapsies on the Internet: First Steps towards Reasoning about Risk and Trust in an Open World | Sophia Drossopoulou {Sophia Drossopoulou Dblpdxsophiadrossopoulou}; James Noble {James Noble Dblpnxjamesnoble}; Mark S. Miller {Mark S. Miller Dblpmxmarksmiller}
+Memory-safe Execution of C on a Java VM | Matthias Grimmer {Matthias Grimmer Dblpbddxihej}; Roland Schatz {Roland Schatz Dblpejxcjag}; Chris Seaton {Chris Seaton Dblpbfaxjjdh}; Thomas Würthinger {Thomas Würthinger Dblpgdxfgec}; Hanspeter Mössenböck {Hanspeter Mössenböck Dblpmxhmossenbock}
+Dynamic Enforcement of Dynamic Policies | Pablo Buiras {Pablo Buiras Dblpahxhjhf}; Bart van Delft {Bart van Delft Dblpbbixbfeb}
+Tierless Programming and Reasoning for Networks | Shriram Krishnamurthi {Shriram Krishnamurthi Dblpkxskrishnamurthi}
+Short Paper: On High-Assurance Information-Flow-Secure Programming Languages | Toby C. Murray {Toby C. Murray Dblpdbxgcij}
+Short Paper: The Meaning of Attack-Resistant Systems | Vijay Ganesh {Vijay Ganesh Dblpgxvijayganesh}; Sebastian Banescu {Sebastian Banescu Dblpddxhghc}; Martín Ochoa {Martín Ochoa Dblpbfxjhcj}
