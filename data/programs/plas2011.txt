@@ -1,0 +1,14 @@
+# PLAS 2011 (6th PLAS), held with PLDI 2011
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Aslan Askarov {Aslan Askarov Dblpcexcbjh} [organizer]; Joshua D. Guttman {Joshua D. Guttman Dblpjbxhace} [organizer]
+@session Papers | 
+Calculating bounds on information leakage using two-bit patterns | Ziyuan Meng {Ziyuan Meng Dblpbefxghgh}; Geoffrey Smith {Geoffrey Smith Dblpdgxceha}
+Differential privacy with information flow control | Arnar Birgisson {Arnar Birgisson Dblpidxcfae}; Frank McSherry {Frank McSherry Dblpfjxfgd}; Martín Abadi {Martín Abadi Dblpaxmartinabadi}
+The potential of sampling for dynamic analysis | Joseph L. Greathouse {Joseph L. Greathouse Dblpbfxcaab}; Todd M. Austin {Todd M. Austin Dblpaxtoddmaustin}
+Limiting information leakage in event-based communication | Willard Rafnsson {Willard Rafnsson Dblpbbhxiacf}; Andrei Sabelfeld {Andrei Sabelfeld Dblpsxandreisabelfeld}
+Capabilities for information flow | Arnar Birgisson {Arnar Birgisson Dblpidxcfae}; Alejandro Russo {Alejandro Russo Dblpeixffde}; Andrei Sabelfeld {Andrei Sabelfeld Dblpsxandreisabelfeld}
+Epistemic temporal logic for information flow security | Musard Balliu {Musard Balliu Dblpcfxhhjg}; Mads Dam {Mads Dam Dblpdxmadsdam}; Gurvan Le Guernic {Gurvan Le Guernic Dblpajxdgab}
+Privacy-aware proof-carrying authorization | Matteo Maffei {Matteo Maffei Dblpcfxdfhb}; Kim Pecina {Kim Pecina Dblpadxfjeg}
+SAFERPHP: finding semantic vulnerabilities in PHP applications | Sooel Son {Sooel Son Dblpajxdggi}; Vitaly Shmatikov {Vitaly Shmatikov Dblpegxgchf}

@@ -1,0 +1,14 @@
+# PLAS 2010 (5th PLAS), held with PLDI 2010
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Anindya Banerjee {Anindya Banerjee Dblpgfxbjca} [organizer]; Deepak Garg {Deepak Garg Dblpefxghig} [organizer]
+@session Papers | 
+Efficient, context-sensitive detection of real-world semantic attacks | Michael D. Bond {Michael D. Bond Dblpdgxcefd}; Varun Srivastava {Varun Srivastava Dblpcdxjgji}; Kathryn S. McKinley {Kathryn S. McKinley Dblpmxksmckinley}; Vitaly Shmatikov {Vitaly Shmatikov Dblpegxgchf}
+Attack model for verification of interval security properties for smart card C codes | Pascal Berthomé {Pascal Berthomé Dblpffxbjhj}; Karine Heydemann {Karine Heydemann Dblpbcxcjg}; Xavier Kauffmann-Tourkestansky {Xavier Kauffmann-Tourkestansky Dblphaxibjc}; Jean-François Lalande {Jean-François Lalande Dblpehxfjid}
+Permissive dynamic information flow analysis | Thomas H. Austin {Thomas H. Austin Dblpcjxhhjg}; Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}
+A more precise security type system for dynamic security tests | Gregory Malecha {Gregory Malecha Dblphexhdhd}; Stephen Chong {Stephen Chong Dblpbdxchje}
+Restricted delegation and revocation in language-based security: (position paper) | D. Hassan {D. Hassan Dblpbefxghhe}; Mohammad Reza Mousavi {Mohammad Reza Mousavi Dblpmxmohammadrezamousavi}; Michel A. Reniers {Michel A. Reniers Dblprxmichelareniers}
+The case for JavaScript transactions: position paper | Mohan Dhawan {Mohan Dhawan Dblpajxecbi}; Chung-chieh Shan {Chung-chieh Shan Dblpsxchungchiehshan}; Vinod Ganapathy {Vinod Ganapathy Dblpegxbihj}
+Class properties for security review in an object-capability subset of Java: (short paper) | Adrian Mettler {Adrian Mettler Dblpjjxdfeh}; David A. Wagner {David A. Wagner Dblpecxfgcg}
+Secure information flow analysis for hardware design: using the right abstraction for the job | Xun Li {Xun Li Dblpdcxgfddyb}; Mohit Tiwari {Mohit Tiwari Dblpddxgf}; Ben Hardekopf {Ben Hardekopf Dblpijxeice}; Timothy Sherwood {Timothy Sherwood Dblpcdxdhhi}; Frederic T. Chong {Frederic T. Chong Dblpcxftchong}

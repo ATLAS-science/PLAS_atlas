@@ -1,0 +1,15 @@
+# PLAS 2012 (7th PLAS), held with PLDI 2012
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Sergio Maffeis {Sergio Maffeis Dblpmxsergiomaffeis} [organizer]; Tamara Rezk {Tamara Rezk Dblpecxghaf} [organizer]
+@session Papers | 
+Typing illegal information flows as program effects | Ana Almeida Matos {Ana Almeida Matos Dblpmxanagualdinaalmeidamatos}; José Fragoso Santos {José Fragoso Santos Dblpbcbxfffc}
+Knowledge-oriented secure multiparty computation | Piotr Mardziel {Piotr Mardziel Dblpcixbaaci}; Michael Hicks {Michael Hicks Dblphxmichaelwhicks}; Jonathan Katz {Jonathan Katz Dblpkxjonathankatz}; Mudhakar Srivatsa {Mudhakar Srivatsa Dblpbgxghee}
+Security-policy monitoring and enforcement with JavaMOP | Soha Hussein {Soha Hussein Dblpbdgxcgcb}; Patrick O'Neil Meredith {Patrick O'Neil Meredith Dblpcjxbage}; Grigore Rosu {Grigore Rosu Dblprxgrigorerosu}
+Security correctness for secure nested transactions: position paper | Dominic Duggan {Dominic Duggan Dblpbgxgjfe}; Ye Wu {Ye Wu Dblpfaxdbebyg}
+A generic approach for security policies composition: position paper | Alejandro Mario Hernandez {Alejandro Mario Hernandez Dblpjgxigfh}; Flemming Nielson {Flemming Nielson Dblpnxflemmingnielson}
+Static flow-sensitive & context-sensitive information-flow analysis for software product lines: position paper | Eric Bodden {Eric Bodden Dblpjexfhee}
+Towards a taint mode for cloud computing web applications | Luciano Bello {Luciano Bello Dblpbbgxfaaf}; Alejandro Russo {Alejandro Russo Dblpeixffde}
+Hash-flow taint analysis of higher-order programs | Shuying Liang {Shuying Liang Dblpjexgfii}; Matthew Might {Matthew Might Dblpfhxcbci}
+Development of secured systems by mixing programs, specifications and proofs in an object-oriented programming environment: a case study within the FoCaLiZe environment | Damien Doligez {Damien Doligez Dblpcdxff}; Mathieu Jaume {Mathieu Jaume Dblphhxbefh}; Renaud Rioboo {Renaud Rioboo Dblpiexbgda}

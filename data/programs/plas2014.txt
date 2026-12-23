@@ -1,0 +1,15 @@
+# PLAS 2014 (9th PLAS), held with ECOOP 2014
+# source: https://dblp.org/db/conf/ecoop/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Alejandro Russo {Alejandro Russo Dblpeixffde} [organizer]; Omer Tripp {Omer Tripp Dblpaixhagc} [organizer]
+@session Papers | 
+To Dream the Impossible Dream: Toward Security Analysis for JavaScript | Julian Dolby {Julian Dolby Dblpaixhaci}
+You Sank My Battleship!: A Case Study in Secure Programming | Alley Stoughton {Alley Stoughton Dblpdhxeac}; Andrew Johnson {Andrew Johnson Dblpgjxcdfiyf}; Samuel Beller {Samuel Beller Dblpbfexcdce}; Karishma Chadha {Karishma Chadha Dblpbcbxeadh}; Dennis Chen {Dennis Chen Dblpebxdii}; Kenneth Foner {Kenneth Foner Dblpbfexcafi}; Michael Zhivich {Michael Zhivich Dblpbgxfahi}
+Generalizing Permissive-Upgrade in Dynamic Information Flow Analysis | Abhishek Bichhawat {Abhishek Bichhawat Dblpgbxbadai}; Vineet Rajani {Vineet Rajani Dblpjjxebeb}; Deepak Garg {Deepak Garg Dblpefxghigyb}; Christian Hammer {Christian Hammer Dblphxchristianhammerb}
+Building Secure Systems with LIO (Demo) | Deian Stefan {Deian Stefan Dblpjbxgbbi}; David Mazières {David Mazières Dblpmxdmazieres}
+A Language-Based Approach to Secure Quorum Replication | Lantian Zheng {Lantian Zheng Dblpjfxdfje}; Andrew C. Myers {Andrew C. Myers Dblpmxandrewcmyers}
+Operational Semantics for Secure Interoperation | Adriaan Larmuseau {Adriaan Larmuseau Dblpbfexcaad}; Marco Patrignani {Marco Patrignani Dblpebxjhcj}; Dave Clarke {Dave Clarke Dblpcjxhaecyb}
+Domain-Polymorphic Programming of Privacy-Preserving Applications | Dan Bogdanov {Dan Bogdanov Dblpbcxeiei}; Peeter Laud {Peeter Laud Dblplxpeeterlaud}; Jaak Randmets {Jaak Randmets Dblpbdcxaidf}
+Monitoring Reactive Systems with Dynamic Channels | Dante Zanarini {Dante Zanarini Dblpbbixhagg}; Mauro Jaskelioff {Mauro Jaskelioff Dblpjbxfbee}
+Paragon: Programming with Information Flow Control (Demo) | Niklas Broberg {Niklas Broberg Dblpffxbhjd}; Bart van Delft {Bart van Delft Dblpbbixbfeb}; David Sands {David Sands Dblpsxdavidsands}

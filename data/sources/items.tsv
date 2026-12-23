@@ -1,0 +1,190 @@
+# One row per programme item of PLAS. Read by tools/import_items.py.
+year	kind	title	people	source
+2006	session	Organizers		https://dblp.org/db/conf/pldi/
+2006	talk	Organizing committee	Vugranam C. Sreedhar [organizer]#s/VugranamCSreedhar;Steve Zdancewic [organizer]#99/3437	https://dblp.org/db/conf/pldi/
+2006	session	Papers		https://dblp.org/db/conf/pldi/
+2006	paper	Object capabilities for security	David A. Wagner#42/5626	https://dblp.org/db/conf/pldi/
+2006	paper	Applying flow-sensitive CQUAL to verify MINIX authorization check placement	Timothy Fraser#12/4816;Nick L. Petroni Jr.#64/2612;William A. Arbaugh#a/WilliamAArbaugh	https://dblp.org/db/conf/pldi/
+2006	paper	Certified In-lined Reference Monitoring on .NET	Kevin W. Hamlen#60/1400;Greg Morrisett#m/JGMorrisett;Fred B. Schneider#s/FredBSchneider	https://dblp.org/db/conf/pldi/
+2006	paper	Combining type-based analysis and model checking for finding counterexamples against non-interference	Hiroshi Unno#24/6058;Naoki Kobayashi#k/NaokiKobayashi;Akinori Yonezawa#y/AkinoriYonezawa	https://dblp.org/db/conf/pldi/
+2006	paper	Precise alias analysis for static detection of web application vulnerabilities	Nenad Jovanovic#64/5263;Christopher Kruegel#k/ChristopherKruegel;Engin Kirda#k/EnginKirda	https://dblp.org/db/conf/pldi/
+2006	paper	Specifying distributed trust management in LolliMon	Jeff Polakow#p/JeffPolakow;Christian Skalka#07/3882	https://dblp.org/db/conf/pldi/
+2006	paper	A microkernel virtual machine: : building security with clear interfaces	Xiaoqi Lu#82/3293;Scott F. Smith#s/ScottFSmith	https://dblp.org/db/conf/pldi/
+2006	paper	Empirical relation between coupling and attackability in software systems: : a case study on DOS	Michael Yanguo Liu#39/5787;Issa Traoré#10/1711	https://dblp.org/db/conf/pldi/
+2006	paper	Trusted declassification: : high-level policy for a security-typed language	Boniface Hicks#16/626;Dave King#k/DaveKing2;Patrick D. McDaniel#m/PatrickDrewMcDaniel;Michael Hicks#h/MichaelWHicks	https://dblp.org/db/conf/pldi/
+2006	paper	Refactoring programs to secure information flows	Scott F. Smith#s/ScottFSmith;Mark Thober#71/4769	https://dblp.org/db/conf/pldi/
+2006	paper	Efficient type inference for secure information flow	Katia Hristova#15/6433;Tom Rothamel#02/4337;Yanhong A. Liu#01/3982;Scott D. Stoller#09/6787	https://dblp.org/db/conf/pldi/
+2007	session	Organizers		https://dblp.org/db/conf/pldi/
+2007	talk	Organizing committee	Michael W. Hicks [organizer]#h/MichaelWHicks	https://dblp.org/db/conf/pldi/
+2007	session	Papers		https://dblp.org/db/conf/pldi/
+2007	paper	Jifclipse: development tools for security-typed languages	Boniface Hicks#16/626;Dave King#k/DaveKing2;Patrick D. McDaniel#m/PatrickDrewMcDaniel	https://dblp.org/db/conf/pldi/
+2007	paper	Improving usability of information flow security in java	Scott F. Smith#s/ScottFSmith;Mark Thober#71/4769	https://dblp.org/db/conf/pldi/
+2007	paper	A domain-specific programming language for secure multiparty computation	Janus Dam Nielsen#79/122;Michael I. Schwartzbach#s/MichaelISchwartzbach	https://dblp.org/db/conf/pldi/
+2007	paper	Quantitative analysis of leakage for multi-threaded programs	Han Chen#02/2724;Pasquale Malacaria#00/1614	https://dblp.org/db/conf/pldi/
+2007	paper	A simulation-based proof technique for dynamic information flow	Stephen McCamant#29/4899;Michael D. Ernst#e/MDErnst	https://dblp.org/db/conf/pldi/
+2007	paper	Cautious virus detection in the extreme	John Case#c/JohnCase;Samuel E. Moelius#89/3947	https://dblp.org/db/conf/pldi/
+2007	paper	Localized delimited release: combining the what and where dimensions of information release	Aslan Askarov#24/2197;Andrei Sabelfeld#s/AndreiSabelfeld	https://dblp.org/db/conf/pldi/
+2007	paper	Towards a logical account of declassification	Anindya Banerjee#65/1920;David A. Naumann#39/2319;Stan Rosenberg#72/963	https://dblp.org/db/conf/pldi/
+2007	paper	Fast probabilistic simulation, nontermination, and secure information flow	Geoffrey Smith#36/2470;Rafael Alpízar#15/4441	https://dblp.org/db/conf/pldi/
+2007	paper	Informal presentation: a trust management perspective on managing policy updates in security-typed languages	Sruthi Bandhakavi#11/54;William H. Winsborough#45/6818;Marianne Winslett#w/MarianneWinslett	https://dblp.org/db/conf/pldi/
+2007	paper	Large-scale analysis of format string vulnerabilities in Debian Linux	Karl Chen#04/2705;David A. Wagner#42/5626	https://dblp.org/db/conf/pldi/
+2007	paper	Guarded models for intrusion detection	Hassen Saïdi#43/691	https://dblp.org/db/conf/pldi/
+2007	paper	Using web application construction frameworks to protect against code injection attacks	V. Benjamin Livshits#46/2924;Úlfar Erlingsson#e/UErlingsson	https://dblp.org/db/conf/pldi/
+2008	session	Organizers		https://dblp.org/db/conf/pldi/
+2008	talk	Organizing committee	Úlfar Erlingsson [organizer]#e/UErlingsson;Marco Pistoia [organizer]#p/MarcoPistoia	https://dblp.org/db/conf/pldi/
+2008	session	Papers		https://dblp.org/db/conf/pldi/
+2008	paper	Simulating midlet's security claims with automata modulo theory	Fabio Massacci#59/6145;Ida Sri Rejeki Siahaan#201/8135	https://dblp.org/db/conf/pldi/
+2008	paper	Aspect-oriented in-lined reference monitors	Kevin W. Hamlen#60/1400;Micah Jones#99/4580	https://dblp.org/db/conf/pldi/
+2008	paper	Verified enforcement of stateful information release policies	Nikhil Swamy#11/5568;Michael Hicks#h/MichaelWHicks	https://dblp.org/db/conf/pldi/
+2008	paper	A compiler-based infrastructure for software-protection	Clifford Liem#07/6584;Yuan Xiang Gu#26/4840;Harold Johnson#94/6092	https://dblp.org/db/conf/pldi/
+2008	paper	A security domain model to assess software for exploitable covert channels	Alan B. Shaffer#31/3503;Mikhail Auguston#a/MAuguston;Cynthia E. Irvine#31/5391;Timothy E. Levin#29/754	https://dblp.org/db/conf/pldi/
+2008	paper	Static path conditions for Java	Christian Hammer#h/ChristianHammer1;Rüdiger Schaade#14/3550;Gregor Snelting#s/GregorSnelting	https://dblp.org/db/conf/pldi/
+2008	paper	Resource bound analysis for database queries	James Cheney#96/3253;Morten Dahl#65/1405	https://dblp.org/db/conf/pldi/
+2008	paper	Evaluating the cost reduction of static code analysis for software security	Dejan Baca#98/3866;Bengt Carlsson#29/5569;Lars Lundberg#58/356	https://dblp.org/db/conf/pldi/
+2008	paper	A type system for data-flow integrity on windows vista	Avik Chaudhuri#89/1643;Prasad Naldurg#90/4404;Sriram K. Rajamani#r/SriramKRajamani	https://dblp.org/db/conf/pldi/
+2008	paper	Dominator-tree analysis for distributed authorization	Miranda Mowbray#64/4283;Antonio Lain#77/1175	https://dblp.org/db/conf/pldi/
+2008	paper	Information flow security of multi-threaded distributed programs	Riccardo Focardi#f/RiccardoFocardi;Matteo Centenaro#36/5635	https://dblp.org/db/conf/pldi/
+2008	paper	Securing nonintrusive web encryption through information flow	Lantian Zheng#95/3594;Andrew C. Myers#m/AndrewCMyers	https://dblp.org/db/conf/pldi/
+2008	paper	Lagrange multipliers and maximum information leakage in different observational models	Pasquale Malacaria#00/1614;Han Chen#02/2724	https://dblp.org/db/conf/pldi/
+2009	session	Organizers		https://dblp.org/db/conf/pldi/
+2009	talk	Organizing committee	Stephen Chong [organizer]#13/2794;David A. Naumann [organizer]#39/2319	https://dblp.org/db/conf/pldi/
+2009	session	Papers		https://dblp.org/db/conf/pldi/
+2009	paper	Language-based security on Android	Avik Chaudhuri#89/1643	https://dblp.org/db/conf/pldi/
+2009	paper	ActionScript bytecode verification with co-logic programming	Brian W. DeVries#27/7796;Gopal Gupta#g/GopalGupta;Kevin W. Hamlen#60/1400;Scott Moore#07/5743-1;Meera Sridhar#74/7731	https://dblp.org/db/conf/pldi/
+2009	paper	Encoding information flow in Aura	Limin Jia#89/161-1;Steve Zdancewic#99/3437	https://dblp.org/db/conf/pldi/
+2009	paper	On PDG-based noninterference and its modular proof	Daniel Wasserrab#76/3401;Denis Lohner#22/7796;Gregor Snelting#s/GregorSnelting	https://dblp.org/db/conf/pldi/
+2009	paper	Catch me if you can: permissive yet secure error handling	Aslan Askarov#24/2197;Andrei Sabelfeld#s/AndreiSabelfeld	https://dblp.org/db/conf/pldi/
+2009	paper	A weakest precondition approach to active attacks analysis	Musard Balliu#25/7796;Isabella Mastroeni#25/5944	https://dblp.org/db/conf/pldi/
+2009	paper	Measuring channel capacity to distinguish undue influence	James Newsome#30/4258;Stephen McCamant#29/4899;Dawn Song#s/DXSong	https://dblp.org/db/conf/pldi/
+2009	paper	An implementation and semantics for transactional memory introspection in Haskell	Arnar Birgisson#83/2504;Úlfar Erlingsson#e/UErlingsson	https://dblp.org/db/conf/pldi/
+2009	paper	Flow-sensitive semantics for dynamic information flow policies	Niklas Broberg#55/1793;David Sands#s/DavidSands	https://dblp.org/db/conf/pldi/
+2009	paper	Efficient purely-dynamic information flow analysis	Thomas H. Austin#29/7796;Cormac Flanagan#f/CormacFlanagan	https://dblp.org/db/conf/pldi/
+2009	paper	A language for information flow: dynamic tracking in multiple interdependent dimensions	Avraham Shinnar#12/5096;Marco Pistoia#p/MarcoPistoia;Anindya Banerjee#65/1920	https://dblp.org/db/conf/pldi/
+2010	session	Organizers		https://dblp.org/db/conf/pldi/
+2010	talk	Organizing committee	Anindya Banerjee [organizer]#65/1920;Deepak Garg [organizer]#45/6786	https://dblp.org/db/conf/pldi/
+2010	session	Papers		https://dblp.org/db/conf/pldi/
+2010	paper	Efficient, context-sensitive detection of real-world semantic attacks	Michael D. Bond#36/2453;Varun Srivastava#23/9698;Kathryn S. McKinley#m/KSMcKinley;Vitaly Shmatikov#46/6275	https://dblp.org/db/conf/pldi/
+2010	paper	Attack model for verification of interval security properties for smart card C codes	Pascal Berthomé#55/1979;Karine Heydemann#12/296;Xavier Kauffmann-Tourkestansky#70/8192;Jean-François Lalande#47/5983	https://dblp.org/db/conf/pldi/
+2010	paper	Permissive dynamic information flow analysis	Thomas H. Austin#29/7796;Cormac Flanagan#f/CormacFlanagan	https://dblp.org/db/conf/pldi/
+2010	paper	A more precise security type system for dynamic security tests	Gregory Malecha#74/7373;Stephen Chong#13/2794	https://dblp.org/db/conf/pldi/
+2010	paper	Restricted delegation and revocation in language-based security: (position paper)	D. Hassan#145/6774;Mohammad Reza Mousavi#m/MohammadRezaMousavi;Michel A. Reniers#r/MichelAReniers	https://dblp.org/db/conf/pldi/
+2010	paper	The case for JavaScript transactions: position paper	Mohan Dhawan#09/4218;Chung-chieh Shan#s/ChungchiehShan;Vinod Ganapathy#46/1879	https://dblp.org/db/conf/pldi/
+2010	paper	Class properties for security review in an object-capability subset of Java: (short paper)	Adrian Mettler#99/3547;David A. Wagner#42/5626	https://dblp.org/db/conf/pldi/
+2010	paper	Secure information flow analysis for hardware design: using the right abstraction for the job	Xun Li#32/6533-1;Mohit Tiwari#33/65;Ben Hardekopf#89/4824;Timothy Sherwood#23/3778;Frederic T. Chong#c/FTChong	https://dblp.org/db/conf/pldi/
+2011	session	Organizers		https://dblp.org/db/conf/pldi/
+2011	talk	Organizing committee	Aslan Askarov [organizer]#24/2197;Joshua D. Guttman [organizer]#91/7024	https://dblp.org/db/conf/pldi/
+2011	session	Papers		https://dblp.org/db/conf/pldi/
+2011	paper	Calculating bounds on information leakage using two-bit patterns	Ziyuan Meng#145/6767;Geoffrey Smith#36/2470	https://dblp.org/db/conf/pldi/
+2011	paper	Differential privacy with information flow control	Arnar Birgisson#83/2504;Frank McSherry#59/563;Martín Abadi#a/MartinAbadi	https://dblp.org/db/conf/pldi/
+2011	paper	The potential of sampling for dynamic analysis	Joseph L. Greathouse#15/2001;Todd M. Austin#a/ToddMAustin	https://dblp.org/db/conf/pldi/
+2011	paper	Limiting information leakage in event-based communication	Willard Rafnsson#117/8025;Andrei Sabelfeld#s/AndreiSabelfeld	https://dblp.org/db/conf/pldi/
+2011	paper	Capabilities for information flow	Arnar Birgisson#83/2504;Alejandro Russo#48/5534;Andrei Sabelfeld#s/AndreiSabelfeld	https://dblp.org/db/conf/pldi/
+2011	paper	Epistemic temporal logic for information flow security	Musard Balliu#25/7796;Mads Dam#d/MadsDam;Gurvan Le Guernic#09/3601	https://dblp.org/db/conf/pldi/
+2011	paper	Privacy-aware proof-carrying authorization	Matteo Maffei#25/3571;Kim Pecina#03/5946	https://dblp.org/db/conf/pldi/
+2011	paper	SAFERPHP: finding semantic vulnerabilities in PHP applications	Sooel Son#09/3668;Vitaly Shmatikov#46/6275	https://dblp.org/db/conf/pldi/
+2012	session	Organizers		https://dblp.org/db/conf/pldi/
+2012	talk	Organizing committee	Sergio Maffeis [organizer]#m/SergioMaffeis;Tamara Rezk [organizer]#42/6705	https://dblp.org/db/conf/pldi/
+2012	session	Papers		https://dblp.org/db/conf/pldi/
+2012	paper	Typing illegal information flows as program effects	Ana Almeida Matos#m/AnaGualdinaAlmeidaMatos;José Fragoso Santos#121/5552	https://dblp.org/db/conf/pldi/
+2012	paper	Knowledge-oriented secure multiparty computation	Piotr Mardziel#28/10028;Michael Hicks#h/MichaelWHicks;Jonathan Katz#k/JonathanKatz;Mudhakar Srivatsa#16/6744	https://dblp.org/db/conf/pldi/
+2012	paper	Security-policy monitoring and enforcement with JavaMOP	Soha Hussein#136/2621;Patrick O'Neil Meredith#29/1064;Grigore Rosu#r/GrigoreRosu	https://dblp.org/db/conf/pldi/
+2012	paper	Security correctness for secure nested transactions: position paper	Dominic Duggan#16/6954;Ye Wu#50/3141-6	https://dblp.org/db/conf/pldi/
+2012	paper	A generic approach for security policies composition: position paper	Alejandro Mario Hernandez#96/8657;Flemming Nielson#n/FlemmingNielson	https://dblp.org/db/conf/pldi/
+2012	paper	Static flow-sensitive & context-sensitive information-flow analysis for software product lines: position paper	Eric Bodden#94/5744	https://dblp.org/db/conf/pldi/
+2012	paper	Towards a taint mode for cloud computing web applications	Luciano Bello#116/5005;Alejandro Russo#48/5534	https://dblp.org/db/conf/pldi/
+2012	paper	Hash-flow taint analysis of higher-order programs	Shuying Liang#94/6588;Matthew Might#57/2128	https://dblp.org/db/conf/pldi/
+2012	paper	Development of secured systems by mixing programs, specifications and proofs in an object-oriented programming environment: a case study within the FoCaLiZe environment	Damien Doligez#23/55;Mathieu Jaume#77/1457;Renaud Rioboo#84/1630	https://dblp.org/db/conf/pldi/
+2013	session	Organizers		https://dblp.org/db/conf/pldi/
+2013	talk	Organizing committee	Prasad Naldurg [organizer]#90/4404;Nikhil Swamy [organizer]#11/5568	https://dblp.org/db/conf/pldi/
+2013	session	Papers		https://dblp.org/db/conf/pldi/
+2013	paper	Fault-tolerant non-interference: invited talk abstract	David Sands#s/DavidSands	https://dblp.org/db/conf/pldi/
+2013	paper	Knowledge inference for optimizing secure multi-party computation	Aseem Rastogi#81/10809;Piotr Mardziel#28/10028;Michael Hicks#h/MichaelWHicks;Matthew A. Hammer#73/10322	https://dblp.org/db/conf/pldi/
+2013	paper	Faceted execution of policy-agnostic programs	Thomas H. Austin#29/7796;Jean Yang#29/1990-1;Cormac Flanagan#f/CormacFlanagan;Armando Solar-Lezama#95/6919	https://dblp.org/db/conf/pldi/
+2013	paper	Security completeness: towards noninterference in composed languages	Andreas Gampe#01/4500;Jeffery von Ronne#69/5450	https://dblp.org/db/conf/pldi/
+2013	paper	Position paper: Sapper - a language for provable hardware policy enforcement	Xun Li#32/6533-1;Vineeth Kashyap#29/9698;Jason K. Oberg#62/2008;Mohit Tiwari#33/65;Vasanth Ram Rajarathinam#51/7689;Ryan Kastner#15/3231;Timothy Sherwood#23/3778;Ben Hardekopf#89/4824;Frederic T. Chong#c/FTChong	https://dblp.org/db/conf/pldi/
+2013	paper	Type-based dependency analysis for javascript	Matthias Keil#56/2692-2;Peter Thiemann#t/PeterThiemann	https://dblp.org/db/conf/pldi/
+2013	paper	WEBLOG: a declarative language for secure web development	Timothy L. Hinrichs#h/TimothyLHinrichs;Daniele Rossetti#145/6795;Gabriele Petronella#145/6781;V. N. Venkatakrishnan#90/5014;A. Prasad Sistla#s/APrasadSistla;Lenore D. Zuck#z/LDZuck	https://dblp.org/db/conf/pldi/
+2013	paper	GlassTube: a lightweight approach to web application integrity	Per A. Hallgren#145/6763;Daniel T. Mauritzson#145/6796;Andrei Sabelfeld#s/AndreiSabelfeld	https://dblp.org/db/conf/pldi/
+2013	paper	Position paper: the science of boxing	Martin Mariusz Lester#72/7705-1	https://dblp.org/db/conf/pldi/
+2014	session	Organizers		https://dblp.org/db/conf/ecoop/
+2014	talk	Organizing committee	Alejandro Russo [organizer]#48/5534;Omer Tripp [organizer]#08/7062	https://dblp.org/db/conf/ecoop/
+2014	session	Papers		https://dblp.org/db/conf/ecoop/
+2014	paper	To Dream the Impossible Dream: Toward Security Analysis for JavaScript	Julian Dolby#08/7028	https://dblp.org/db/conf/ecoop/
+2014	paper	You Sank My Battleship!: A Case Study in Secure Programming	Alley Stoughton#37/402;Andrew Johnson#69/2358-5;Samuel Beller#154/2324;Karishma Chadha#121/4037;Dennis Chen#41/388;Kenneth Foner#154/2058;Michael Zhivich#16/5078	https://dblp.org/db/conf/ecoop/
+2014	paper	Generalizing Permissive-Upgrade in Dynamic Information Flow Analysis	Abhishek Bichhawat#61/10308;Vineet Rajani#99/4141;Deepak Garg#45/6786-1;Christian Hammer#h/ChristianHammer1	https://dblp.org/db/conf/ecoop/
+2014	paper	Building Secure Systems with LIO (Demo)	Deian Stefan#91/6118;David Mazières#m/DMazieres	https://dblp.org/db/conf/ecoop/
+2014	paper	A Language-Based Approach to Secure Quorum Replication	Lantian Zheng#95/3594;Andrew C. Myers#m/AndrewCMyers	https://dblp.org/db/conf/ecoop/
+2014	paper	Operational Semantics for Secure Interoperation	Adriaan Larmuseau#154/2003;Marco Patrignani#41/9729;Dave Clarke#29/7042-1	https://dblp.org/db/conf/ecoop/
+2014	paper	Domain-Polymorphic Programming of Privacy-Preserving Applications	Dan Bogdanov#12/4848;Peeter Laud#l/PeeterLaud;Jaak Randmets#132/0835	https://dblp.org/db/conf/ecoop/
+2014	paper	Monitoring Reactive Systems with Dynamic Channels	Dante Zanarini#118/7066;Mauro Jaskelioff#91/5144	https://dblp.org/db/conf/ecoop/
+2014	paper	Paragon: Programming with Information Flow Control (Demo)	Niklas Broberg#55/1793;Bart van Delft#118/1541;David Sands#s/DavidSands	https://dblp.org/db/conf/ecoop/
+2015	session	Organizers		https://dblp.org/db/conf/ecoop/
+2015	talk	Organizing committee	Michael Clarkson [organizer]#167/6143;Limin Jia [organizer]#89/161	https://dblp.org/db/conf/ecoop/
+2015	session	Papers		https://dblp.org/db/conf/ecoop/
+2015	paper	Micro-Policies: Formally Verified, Tag-Based Security Monitors	Catalin Hritcu#09/2281	https://dblp.org/db/conf/ecoop/
+2015	paper	Swapsies on the Internet: First Steps towards Reasoning about Risk and Trust in an Open World	Sophia Drossopoulou#d/SophiaDrossopoulou;James Noble#n/JamesNoble;Mark S. Miller#m/MarkSMiller	https://dblp.org/db/conf/ecoop/
+2015	paper	Memory-safe Execution of C on a Java VM	Matthias Grimmer#133/8749;Roland Schatz#49/2906;Chris Seaton#150/9937;Thomas Würthinger#63/5642;Hanspeter Mössenböck#m/HMossenbock	https://dblp.org/db/conf/ecoop/
+2015	paper	Dynamic Enforcement of Dynamic Policies	Pablo Buiras#07/7975;Bart van Delft#118/1541	https://dblp.org/db/conf/ecoop/
+2015	paper	Tierless Programming and Reasoning for Networks	Shriram Krishnamurthi#k/SKrishnamurthi	https://dblp.org/db/conf/ecoop/
+2015	paper	Short Paper: On High-Assurance Information-Flow-Secure Programming Languages	Toby C. Murray#31/6289	https://dblp.org/db/conf/ecoop/
+2015	paper	Short Paper: The Meaning of Attack-Resistant Systems	Vijay Ganesh#g/VijayGanesh;Sebastian Banescu#33/7672;Martín Ochoa#15/9729	https://dblp.org/db/conf/ecoop/
+2016	session	Organizers		https://dblp.org/db/conf/ccs/
+2016	talk	Organizing committee	Toby C. Murray [organizer]#31/6289;Deian Stefan [organizer]#91/6118	https://dblp.org/db/conf/ccs/
+2016	session	Papers		https://dblp.org/db/conf/ccs/
+2016	paper	Flow: Abstract Interpretation of JavaScript for Type Checking and Beyond	Avik Chaudhuri#89/1643	https://dblp.org/db/conf/ccs/
+2016	paper	Static Detection of User-specified Security Vulnerabilities in Client-side JavaScript	Jens Nicolay#82/10404;Valentijn Spruyt#219/9009;Coen De Roover#73/5666	https://dblp.org/db/conf/ccs/
+2016	paper	On Formalizing Information-Flow Control Libraries	Marco Vassena#185/6272;Alejandro Russo#48/5534	https://dblp.org/db/conf/ccs/
+2016	paper	Future-dependent Flow Policies with Prophetic Variables	Ximeng Li#86/7993-1;Flemming Nielson#n/FlemmingNielson;Hanne Riis Nielson#n/HanneRiisNielson	https://dblp.org/db/conf/ccs/
+2016	paper	In-Depth Enforcement of Dynamic Integrity Taint Analysis	Sepehr Amir-Mohammadian#134/8129;Christian Skalka#07/3882	https://dblp.org/db/conf/ccs/
+2016	paper	JSPChecker: Static Detection of Context-Sensitive Cross-Site Scripting Flaws in Legacy Web Applications	Antonín Steinhauser#143/4749;François Gauthier#65/9612-1	https://dblp.org/db/conf/ccs/
+2016	paper	Short Paper: Rusty Types for Solid Safety	Sergio Benitez#219/9016	https://dblp.org/db/conf/ccs/
+2016	paper	Short Paper: Bounding Information Leakage Using Implication Graph	Ziyuan Meng#145/6767	https://dblp.org/db/conf/ccs/
+2016	paper	Short Paper: Dynamic leakage: A Need for a New Quantitative Information Flow Measure	Nataliia Bielova#85/150	https://dblp.org/db/conf/ccs/
+2016	paper	Verified Secure Implementations for the HTTPS Ecosystem: Invited Talk	Cédric Fournet#f/CedricFournet	https://dblp.org/db/conf/ccs/
+2016	paper	Formal Verification of Smart Contracts: Short Paper	Karthikeyan Bhargavan#80/3503;Antoine Delignat-Lavaud#121/1113;Cédric Fournet#f/CedricFournet;Anitha Gollamudi#187/9761;Georges Gonthier#40/3912;Nadim Kobeissi#131/6696;Natalia Kulatova#219/9026;Aseem Rastogi#81/10809;Thomas Sibut-Pinote#147/4419;Nikhil Swamy#11/5568;Santiago Zanella-Béguelin#70/2200	https://dblp.org/db/conf/ccs/
+2016	paper	Automatic Trigger Generation for Rule-based Smart Homes	Chandrakana Nandi#157/8240;Michael D. Ernst#e/MDErnst	https://dblp.org/db/conf/ccs/
+2016	paper	Short Paper: Superhacks: Exploring and Preventing Vulnerabilities in Browser Binding Code	Fraser Brown#177/8590	https://dblp.org/db/conf/ccs/
+2017	session	Papers		https://dblp.org/db/conf/ccs/
+2017	paper	Languages for Oblivious Computation	Michael Hicks#h/MichaelWHicks	https://dblp.org/db/conf/ccs/
+2017	paper	CFG Construction Soundness in Control-Flow Integrity	Gang Tan#91/6206;Trent Jaeger#45/576	https://dblp.org/db/conf/ccs/
+2017	paper	Using Precise Taint Tracking for Auto-sanitization	Tejas Saoji#219/9071;Thomas H. Austin#29/7796;Cormac Flanagan#f/CormacFlanagan	https://dblp.org/db/conf/ccs/
+2017	paper	Modular Synthesis of Heap Exploits	Dusan Repel#148/0012;Johannes Kinder#74/3780;Lorenzo Cavallaro#95/5162	https://dblp.org/db/conf/ccs/
+2017	paper	Compiler Optimizations with Retrofitting Transformations: Is there a Semantic Mismatch?	Jay P. Lim#219/9089;Vinod Ganapathy#46/1879;Santosh Nagarakatte#57/1735	https://dblp.org/db/conf/ccs/
+2017	paper	Short Paper: Towards Information Flow Reasoning about Real-World C Code	Samuel Grütter#177/8050;Toby C. Murray#31/6289	https://dblp.org/db/conf/ccs/
+2017	paper	Annotated Multisemantics To Prove Non-Interference Analyses	Gurvan Cabon#190/4502;Alan Schmitt#36/5932	https://dblp.org/db/conf/ccs/
+2017	paper	Design-time Quantification of Integrity in Cyber-physical Systems	Eric Rothstein Morris#177/7285;Carlos G. Murguia#131/2612;Martín Ochoa#15/9729	https://dblp.org/db/conf/ccs/
+2017	paper	Authorization Contracts	Stephen Chong#13/2794	https://dblp.org/db/conf/ccs/
+2017	paper	Encoding DCC in Haskell	Maximilian Algehed#202/9706;Alejandro Russo#48/5534	https://dblp.org/db/conf/ccs/
+2017	paper	A Sequent Calculus for Counterfactual Reasoning	McKenna McCall#219/9059;Lay Kuan Loh#164/6240;Limin Jia#89/161-1	https://dblp.org/db/conf/ccs/
+2017	paper	Simplicity: A New Language for Blockchains	Russell O'Connor#59/6733	https://dblp.org/db/conf/ccs/
+2018	session	Organizers		https://dblp.org/db/conf/ccs/
+2018	talk	Organizing committee	Mário S. Alvim [organizer]#84/8371;Stéphanie Delaune [organizer]#67/5099	https://dblp.org/db/conf/ccs/
+2018	session	Papers		https://dblp.org/db/conf/ccs/
+2018	paper	Formal Verification of Differential Privacy	Marco Gaboardi#84/3396	https://dblp.org/db/conf/ccs/
+2018	paper	Sensitivity Analysis of SQL Queries	Peeter Laud#l/PeeterLaud;Martin Pettai#34/10763;Jaak Randmets#132/0835	https://dblp.org/db/conf/ccs/
+2018	paper	Geometric Noise for Locally Private Counting Queries	Lefki Kacem#238/7627;Catuscia Palamidessi#p/CPalamidessi	https://dblp.org/db/conf/ccs/
+2018	paper	Prudent Design Principles for Information Flow Control	Iulia Bastys#195/5398;Frank Piessens#85/6647;Andrei Sabelfeld#s/AndreiSabelfeld	https://dblp.org/db/conf/ccs/
+2018	paper	A Perspective on the Dependency Core Calculus	Maximilian Algehed#202/9706	https://dblp.org/db/conf/ccs/
+2018	paper	Securing Compilation Against Memory Probing	Frédéric Besson#03/2520;Alexandre Dang#238/6333;Thomas P. Jensen#69/4418	https://dblp.org/db/conf/ccs/
+2018	paper	Network Verification: Successes, Challenges, and Opportunities	Nate Foster#15/3253	https://dblp.org/db/conf/ccs/
+2018	paper	Binary Similarity Detection Using Machine Learning	Noam Shalev#177/8605;Nimrod Partush#130/9983	https://dblp.org/db/conf/ccs/
+2018	paper	Context-Sensitive Flow Graph and Projective Single Assignment Form for Resolving Context-Dependency of Binary Code	Tomonori Izumida#57/6997;Akira Mori#24/3017;Masatomo Hashimoto#83/4175	https://dblp.org/db/conf/ccs/
+2019	session	Organizers		https://dblp.org/db/conf/ccs/
+2019	talk	Organizing committee	Piotr Mardziel [organizer]#28/10028;Niki Vazou [organizer]#05/10429	https://dblp.org/db/conf/ccs/
+2019	session	Papers		https://dblp.org/db/conf/ccs/
+2019	paper	Are All Firewall Systems Equally Powerful?	Lorenzo Ceragioli#235/1550;Pierpaolo Degano#90/1344;Letterio Galletta#00/10043	https://dblp.org/db/conf/ccs/
+2019	paper	Unacceptable Behavior: Robust PDF Malware Detection Using Abstract Interpretation	Alexander Jordan#121/2630;François Gauthier#65/9612-1;Behnaz Hassanshahi#133/8740;David Zhao#89/5719-1	https://dblp.org/db/conf/ccs/
+2019	paper	High-Level Cryptographic Abstractions	Christopher Kane#155/8099;Bo Lin#97/339;Saksham Chand#182/1836;Scott D. Stoller#09/6787;Yanhong A. Liu#01/3982	https://dblp.org/db/conf/ccs/
+2019	paper	An Empirical Study of Information Flows in Real-World JavaScript	Cristian-Alexandru Staicu#179/8624;Daniel Schoepe#144/8720;Musard Balliu#25/7796;Michael Pradel#25/2188;Andrei Sabelfeld#s/AndreiSabelfeld	https://dblp.org/db/conf/ccs/
+2019	paper	Simple Noninterference by Normalization	Carlos Tomé Cortiñas#231/5147;Nachiappan Valliappan#133/5250	https://dblp.org/db/conf/ccs/
+2020	session	Organizers		https://dblp.org/db/conf/ccs/
+2020	talk	Organizing committee	Alley Stoughton [organizer]#37/402;Marco Vassena [organizer]#185/6272	https://dblp.org/db/conf/ccs/
+2020	session	Papers		https://dblp.org/db/conf/ccs/
+2020	paper	From Verified Compilation to Secure Compilation: a Semantic Approach	Sandrine Blazy#b/SandrineBlazy	https://dblp.org/db/conf/ccs/
+2020	paper	Short Paper: Secure Multiparty Logic Programming	Alisa Pankova#117/8010;Joosep Jääger#276/5592	https://dblp.org/db/conf/ccs/
+2020	paper	Short Paper: Probabilistically Almost-Oblivious Computation	Ian Sweet#210/2486;David Darais#10/8656;Michael Hicks#h/MichaelWHicks	https://dblp.org/db/conf/ccs/
+2020	paper	Short Paper: Weak Runtime-Irrelevant Typing for Security	Matthías Páll Gissurarson#231/5143;Agustín Mista#207/9516	https://dblp.org/db/conf/ccs/
+2020	paper	Short Paper: Modular Black-box Runtime Verification of Security Protocols	Kevin Morio#267/9482;Dennis Jackson#242/3244;Marco Vassena#185/6272;Robert Künnemann#89/11274	https://dblp.org/db/conf/ccs/
+2020	paper	How APIs Are Both the Illness and the Cure: The Software Heterogeneity Problem in Modern Web Applications	Jean Yang#29/1990-1	https://dblp.org/db/conf/ccs/
+2020	paper	Automatic Discovery and Synthesis of Checksum Algorithms from Binary Data Samples	Lauren Labell#312/7902;Jared Chandler#263/3020;Kathleen Fisher#83/5986	https://dblp.org/db/conf/ccs/
+2020	paper	Short Paper: Blockcheck the Typechain	Sergio Benitez#219/9016;Jonathan Cogan#227/3402;Alejandro Russo#48/5534	https://dblp.org/db/conf/ccs/

@@ -1,0 +1,15 @@
+# PLAS 2018 (13th PLAS), held with CCS 2018
+# source: https://dblp.org/db/conf/ccs/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Mário S. Alvim {Mário S. Alvim Dblpiexidhb} [organizer]; Stéphanie Delaune {Stéphanie Delaune Dblpghxfajj} [organizer]
+@session Papers | 
+Formal Verification of Differential Privacy | Marco Gaboardi {Marco Gaboardi Dblpiexddjg}
+Sensitivity Analysis of SQL Queries | Peeter Laud {Peeter Laud Dblplxpeeterlaud}; Martin Pettai {Martin Pettai Dblpdexbahgd}; Jaak Randmets {Jaak Randmets Dblpbdcxaidf}
+Geometric Noise for Locally Private Counting Queries | Lefki Kacem {Lefki Kacem Dblpcdixhgch}; Catuscia Palamidessi {Catuscia Palamidessi Dblppxcpalamidessi}
+Prudent Design Principles for Information Flow Control | Iulia Bastys {Iulia Bastys Dblpbjfxfdji}; Frank Piessens {Frank Piessens Dblpifxggeh}; Andrei Sabelfeld {Andrei Sabelfeld Dblpsxandreisabelfeld}
+A Perspective on the Dependency Core Calculus | Maximilian Algehed {Maximilian Algehed Dblpcacxjhag}
+Securing Compilation Against Memory Probing | Frédéric Besson {Frédéric Besson Dblpadxcfca}; Alexandre Dang {Alexandre Dang Dblpcdixgddd}; Thomas P. Jensen {Thomas P. Jensen Dblpgjxeebi}
+Network Verification: Successes, Challenges, and Opportunities | Nate Foster {Nate Foster Dblpbfxdcfd}
+Binary Similarity Detection Using Machine Learning | Noam Shalev {Noam Shalev Dblpbhhxigaf}; Nimrod Partush {Nimrod Partush Dblpbdaxjjid}
+Context-Sensitive Flow Graph and Projective Single Assignment Form for Resolving Context-Dependency of Binary Code | Tomonori Izumida {Tomonori Izumida Dblpfhxgjjh}; Akira Mori {Akira Mori Dblpcexdabh}; Masatomo Hashimoto {Masatomo Hashimoto Dblpidxebhf}

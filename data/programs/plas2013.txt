@@ -1,0 +1,15 @@
+# PLAS 2013 (8th PLAS), held with PLDI 2013
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Prasad Naldurg {Prasad Naldurg Dblpjaxeeae} [organizer]; Nikhil Swamy {Nikhil Swamy Dblpbbxffgi} [organizer]
+@session Papers | 
+Fault-tolerant non-interference: invited talk abstract | David Sands {David Sands Dblpsxdavidsands}
+Knowledge inference for optimizing secure multi-party computation | Aseem Rastogi {Aseem Rastogi Dblpibxbaiaj}; Piotr Mardziel {Piotr Mardziel Dblpcixbaaci}; Michael Hicks {Michael Hicks Dblphxmichaelwhicks}; Matthew A. Hammer {Matthew A. Hammer Dblphdxbadcc}
+Faceted execution of policy-agnostic programs | Thomas H. Austin {Thomas H. Austin Dblpcjxhhjg}; Jean Yang {Jean Yang Dblpcjxbjjayb}; Cormac Flanagan {Cormac Flanagan Dblpfxcormacflanagan}; Armando Solar-Lezama {Armando Solar-Lezama Dblpjfxgjbj}
+Security completeness: towards noninterference in composed languages | Andreas Gampe {Andreas Gampe Dblpabxefaa}; Jeffery von Ronne {Jeffery von Ronne Dblpgjxfefa}
+Position paper: Sapper - a language for provable hardware policy enforcement | Xun Li {Xun Li Dblpdcxgfddyb}; Vineeth Kashyap {Vineeth Kashyap Dblpcjxjgji}; Jason K. Oberg {Jason K. Oberg Dblpgcxcaai}; Mohit Tiwari {Mohit Tiwari Dblpddxgf}; Vasanth Ram Rajarathinam {Vasanth Ram Rajarathinam Dblpfbxhgij}; Ryan Kastner {Ryan Kastner Dblpbfxdcdb}; Timothy Sherwood {Timothy Sherwood Dblpcdxdhhi}; Ben Hardekopf {Ben Hardekopf Dblpijxeice}; Frederic T. Chong {Frederic T. Chong Dblpcxftchong}
+Type-based dependency analysis for javascript | Matthias Keil {Matthias Keil Dblpfgxcgjcyc}; Peter Thiemann {Peter Thiemann Dblptxpeterthiemann}
+WEBLOG: a declarative language for secure web development | Timothy L. Hinrichs {Timothy L. Hinrichs Dblphxtimothylhinrichs}; Daniele Rossetti {Daniele Rossetti Dblpbefxghjf}; Gabriele Petronella {Gabriele Petronella Dblpbefxghib}; V. N. Venkatakrishnan {V. N. Venkatakrishnan Dblpjaxfabe}; A. Prasad Sistla {A. Prasad Sistla Dblpsxaprasadsistla}; Lenore D. Zuck {Lenore D. Zuck Dblpzxldzuck}
+GlassTube: a lightweight approach to web application integrity | Per A. Hallgren {Per A. Hallgren Dblpbefxghgd}; Daniel T. Mauritzson {Daniel T. Mauritzson Dblpbefxghjg}; Andrei Sabelfeld {Andrei Sabelfeld Dblpsxandreisabelfeld}
+Position paper: the science of boxing | Martin Mariusz Lester {Martin Mariusz Lester Dblphcxhhafyb}

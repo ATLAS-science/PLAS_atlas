@@ -1,0 +1,22 @@
+# Settings of the PLAS atlas. Read by tools/build_atlas.py.
+id: plas
+short: "PLAS"
+name: "Workshop on Programming Languages and Analysis for Security"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/PLAS_atlas
+site: https://atlas-science.github.io/PLAS_atlas/
+intro: >-
+  Every circle is a person who took part in PLAS, the Workshop on Programming Languages and Analysis for Security:
+  a workshop on safe programs: how a programming language can stop a program from giving away secrets.
+  It met with PLDI from 2006 to 2013, with ECOOP (a European conference on programming) in 2014 and 2015, and with CCS (a conference on computer security) from 2016 to 2020.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers and the names of the chairs come from dblp (https://dblp.org/db/conf/pldi/, https://dblp.org/db/conf/ecoop/ and https://dblp.org/db/conf/ccs/).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the invited talks without a paper, the chairs of 2017, and the meetings after 2020.
+talks_note: >-
+  Keynotes, talks, posters, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

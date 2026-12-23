@@ -1,0 +1,189 @@
+edition,year,kind,title,people,session,track,programme
+1,2006,session,Organizers,,,,plas2006.txt
+1,2006,talk,Organizing committee,Vugranam C. Sreedhar (organizer); Steve Zdancewic (organizer),Organizers,,plas2006.txt
+1,2006,session,Papers,,,,plas2006.txt
+1,2006,paper,Object capabilities for security,David A. Wagner,Papers,,plas2006.txt
+1,2006,paper,Applying flow-sensitive CQUAL to verify MINIX authorization check placement,Timothy Fraser; Nick L. Petroni Jr.; William A. Arbaugh,Papers,,plas2006.txt
+1,2006,paper,Certified In-lined Reference Monitoring on .NET,Kevin W. Hamlen; Greg Morrisett; Fred B. Schneider,Papers,,plas2006.txt
+1,2006,paper,Combining type-based analysis and model checking for finding counterexamples against non-interference,Hiroshi Unno; Naoki Kobayashi; Akinori Yonezawa,Papers,,plas2006.txt
+1,2006,paper,Precise alias analysis for static detection of web application vulnerabilities,Nenad Jovanovic; Christopher Kruegel; Engin Kirda,Papers,,plas2006.txt
+1,2006,paper,Specifying distributed trust management in LolliMon,Jeff Polakow; Christian Skalka,Papers,,plas2006.txt
+1,2006,paper,A microkernel virtual machine: : building security with clear interfaces,Xiaoqi Lu; Scott F. Smith,Papers,,plas2006.txt
+1,2006,paper,Empirical relation between coupling and attackability in software systems: : a case study on DOS,Michael Yanguo Liu; Issa Traoré,Papers,,plas2006.txt
+1,2006,paper,Trusted declassification: : high-level policy for a security-typed language,Boniface Hicks; Dave King; Patrick D. McDaniel; Michael Hicks,Papers,,plas2006.txt
+1,2006,paper,Refactoring programs to secure information flows,Scott F. Smith; Mark Thober,Papers,,plas2006.txt
+1,2006,paper,Efficient type inference for secure information flow,Katia Hristova; Tom Rothamel; Yanhong A. Liu; Scott D. Stoller,Papers,,plas2006.txt
+2,2007,session,Organizers,,,,plas2007.txt
+2,2007,talk,Organizing committee,Michael Hicks (organizer),Organizers,,plas2007.txt
+2,2007,session,Papers,,,,plas2007.txt
+2,2007,paper,Jifclipse: development tools for security-typed languages,Boniface Hicks; Dave King; Patrick D. McDaniel,Papers,,plas2007.txt
+2,2007,paper,Improving usability of information flow security in java,Scott F. Smith; Mark Thober,Papers,,plas2007.txt
+2,2007,paper,A domain-specific programming language for secure multiparty computation,Janus Dam Nielsen; Michael I. Schwartzbach,Papers,,plas2007.txt
+2,2007,paper,Quantitative analysis of leakage for multi-threaded programs,Han Chen; Pasquale Malacaria,Papers,,plas2007.txt
+2,2007,paper,A simulation-based proof technique for dynamic information flow,Stephen McCamant; Michael D. Ernst,Papers,,plas2007.txt
+2,2007,paper,Cautious virus detection in the extreme,John Case; Samuel E. Moelius,Papers,,plas2007.txt
+2,2007,paper,Localized delimited release: combining the what and where dimensions of information release,Aslan Askarov; Andrei Sabelfeld,Papers,,plas2007.txt
+2,2007,paper,Towards a logical account of declassification,Anindya Banerjee; David A. Naumann; Stan Rosenberg,Papers,,plas2007.txt
+2,2007,paper,"Fast probabilistic simulation, nontermination, and secure information flow",Geoffrey Smith; Rafael Alpízar,Papers,,plas2007.txt
+2,2007,paper,Informal presentation: a trust management perspective on managing policy updates in security-typed languages,Sruthi Bandhakavi; William H. Winsborough; Marianne Winslett,Papers,,plas2007.txt
+2,2007,paper,Large-scale analysis of format string vulnerabilities in Debian Linux,Karl Chen; David A. Wagner,Papers,,plas2007.txt
+2,2007,paper,Guarded models for intrusion detection,Hassen Saïdi,Papers,,plas2007.txt
+2,2007,paper,Using web application construction frameworks to protect against code injection attacks,V. Benjamin Livshits; Úlfar Erlingsson,Papers,,plas2007.txt
+3,2008,session,Organizers,,,,plas2008.txt
+3,2008,talk,Organizing committee,Úlfar Erlingsson (organizer); Marco Pistoia (organizer),Organizers,,plas2008.txt
+3,2008,session,Papers,,,,plas2008.txt
+3,2008,paper,Simulating midlet's security claims with automata modulo theory,Fabio Massacci; Ida Sri Rejeki Siahaan,Papers,,plas2008.txt
+3,2008,paper,Aspect-oriented in-lined reference monitors,Kevin W. Hamlen; Micah Jones,Papers,,plas2008.txt
+3,2008,paper,Verified enforcement of stateful information release policies,Nikhil Swamy; Michael Hicks,Papers,,plas2008.txt
+3,2008,paper,A compiler-based infrastructure for software-protection,Clifford Liem; Yuan Xiang Gu; Harold Johnson,Papers,,plas2008.txt
+3,2008,paper,A security domain model to assess software for exploitable covert channels,Alan B. Shaffer; Mikhail Auguston; Cynthia E. Irvine; Timothy E. Levin,Papers,,plas2008.txt
+3,2008,paper,Static path conditions for Java,Christian Hammer; Rüdiger Schaade; Gregor Snelting,Papers,,plas2008.txt
+3,2008,paper,Resource bound analysis for database queries,James Cheney; Morten Dahl,Papers,,plas2008.txt
+3,2008,paper,Evaluating the cost reduction of static code analysis for software security,Dejan Baca; Bengt Carlsson; Lars Lundberg,Papers,,plas2008.txt
+3,2008,paper,A type system for data-flow integrity on windows vista,Avik Chaudhuri; Prasad Naldurg; Sriram K. Rajamani,Papers,,plas2008.txt
+3,2008,paper,Dominator-tree analysis for distributed authorization,Miranda Mowbray; Antonio Lain,Papers,,plas2008.txt
+3,2008,paper,Information flow security of multi-threaded distributed programs,Riccardo Focardi; Matteo Centenaro,Papers,,plas2008.txt
+3,2008,paper,Securing nonintrusive web encryption through information flow,Lantian Zheng; Andrew C. Myers,Papers,,plas2008.txt
+3,2008,paper,Lagrange multipliers and maximum information leakage in different observational models,Pasquale Malacaria; Han Chen,Papers,,plas2008.txt
+4,2009,session,Organizers,,,,plas2009.txt
+4,2009,talk,Organizing committee,Stephen Chong (organizer); David A. Naumann (organizer),Organizers,,plas2009.txt
+4,2009,session,Papers,,,,plas2009.txt
+4,2009,paper,Language-based security on Android,Avik Chaudhuri,Papers,,plas2009.txt
+4,2009,paper,ActionScript bytecode verification with co-logic programming,Brian W. DeVries; Gopal Gupta; Kevin W. Hamlen; Scott Moore; Meera Sridhar,Papers,,plas2009.txt
+4,2009,paper,Encoding information flow in Aura,Limin Jia; Steve Zdancewic,Papers,,plas2009.txt
+4,2009,paper,On PDG-based noninterference and its modular proof,Daniel Wasserrab; Denis Lohner; Gregor Snelting,Papers,,plas2009.txt
+4,2009,paper,Catch me if you can: permissive yet secure error handling,Aslan Askarov; Andrei Sabelfeld,Papers,,plas2009.txt
+4,2009,paper,A weakest precondition approach to active attacks analysis,Musard Balliu; Isabella Mastroeni,Papers,,plas2009.txt
+4,2009,paper,Measuring channel capacity to distinguish undue influence,James Newsome; Stephen McCamant; Dawn Song,Papers,,plas2009.txt
+4,2009,paper,An implementation and semantics for transactional memory introspection in Haskell,Arnar Birgisson; Úlfar Erlingsson,Papers,,plas2009.txt
+4,2009,paper,Flow-sensitive semantics for dynamic information flow policies,Niklas Broberg; David Sands,Papers,,plas2009.txt
+4,2009,paper,Efficient purely-dynamic information flow analysis,Thomas H. Austin; Cormac Flanagan,Papers,,plas2009.txt
+4,2009,paper,A language for information flow: dynamic tracking in multiple interdependent dimensions,Avraham Shinnar; Marco Pistoia; Anindya Banerjee,Papers,,plas2009.txt
+5,2010,session,Organizers,,,,plas2010.txt
+5,2010,talk,Organizing committee,Anindya Banerjee (organizer); Deepak Garg (organizer),Organizers,,plas2010.txt
+5,2010,session,Papers,,,,plas2010.txt
+5,2010,paper,"Efficient, context-sensitive detection of real-world semantic attacks",Michael D. Bond; Varun Srivastava; Kathryn S. McKinley; Vitaly Shmatikov,Papers,,plas2010.txt
+5,2010,paper,Attack model for verification of interval security properties for smart card C codes,Pascal Berthomé; Karine Heydemann; Xavier Kauffmann-Tourkestansky; Jean-François Lalande,Papers,,plas2010.txt
+5,2010,paper,Permissive dynamic information flow analysis,Thomas H. Austin; Cormac Flanagan,Papers,,plas2010.txt
+5,2010,paper,A more precise security type system for dynamic security tests,Gregory Malecha; Stephen Chong,Papers,,plas2010.txt
+5,2010,paper,Restricted delegation and revocation in language-based security: (position paper),D. Hassan; Mohammad Reza Mousavi; Michel A. Reniers,Papers,,plas2010.txt
+5,2010,paper,The case for JavaScript transactions: position paper,Mohan Dhawan; Chung-chieh Shan; Vinod Ganapathy,Papers,,plas2010.txt
+5,2010,paper,Class properties for security review in an object-capability subset of Java: (short paper),Adrian Mettler; David A. Wagner,Papers,,plas2010.txt
+5,2010,paper,Secure information flow analysis for hardware design: using the right abstraction for the job,Xun Li; Mohit Tiwari; Ben Hardekopf; Timothy Sherwood; Frederic T. Chong,Papers,,plas2010.txt
+6,2011,session,Organizers,,,,plas2011.txt
+6,2011,talk,Organizing committee,Aslan Askarov (organizer); Joshua D. Guttman (organizer),Organizers,,plas2011.txt
+6,2011,session,Papers,,,,plas2011.txt
+6,2011,paper,Calculating bounds on information leakage using two-bit patterns,Ziyuan Meng; Geoffrey Smith,Papers,,plas2011.txt
+6,2011,paper,Differential privacy with information flow control,Arnar Birgisson; Frank McSherry; Martín Abadi,Papers,,plas2011.txt
+6,2011,paper,The potential of sampling for dynamic analysis,Joseph L. Greathouse; Todd M. Austin,Papers,,plas2011.txt
+6,2011,paper,Limiting information leakage in event-based communication,Willard Rafnsson; Andrei Sabelfeld,Papers,,plas2011.txt
+6,2011,paper,Capabilities for information flow,Arnar Birgisson; Alejandro Russo; Andrei Sabelfeld,Papers,,plas2011.txt
+6,2011,paper,Epistemic temporal logic for information flow security,Musard Balliu; Mads Dam; Gurvan Le Guernic,Papers,,plas2011.txt
+6,2011,paper,Privacy-aware proof-carrying authorization,Matteo Maffei; Kim Pecina,Papers,,plas2011.txt
+6,2011,paper,SAFERPHP: finding semantic vulnerabilities in PHP applications,Sooel Son; Vitaly Shmatikov,Papers,,plas2011.txt
+7,2012,session,Organizers,,,,plas2012.txt
+7,2012,talk,Organizing committee,Sergio Maffeis (organizer); Tamara Rezk (organizer),Organizers,,plas2012.txt
+7,2012,session,Papers,,,,plas2012.txt
+7,2012,paper,Typing illegal information flows as program effects,Ana Almeida Matos; José Fragoso Santos,Papers,,plas2012.txt
+7,2012,paper,Knowledge-oriented secure multiparty computation,Piotr Mardziel; Michael Hicks; Jonathan Katz; Mudhakar Srivatsa,Papers,,plas2012.txt
+7,2012,paper,Security-policy monitoring and enforcement with JavaMOP,Soha Hussein; Patrick O'Neil Meredith; Grigore Rosu,Papers,,plas2012.txt
+7,2012,paper,Security correctness for secure nested transactions: position paper,Dominic Duggan; Ye Wu,Papers,,plas2012.txt
+7,2012,paper,A generic approach for security policies composition: position paper,Alejandro Mario Hernandez; Flemming Nielson,Papers,,plas2012.txt
+7,2012,paper,Static flow-sensitive & context-sensitive information-flow analysis for software product lines: position paper,Eric Bodden,Papers,,plas2012.txt
+7,2012,paper,Towards a taint mode for cloud computing web applications,Luciano Bello; Alejandro Russo,Papers,,plas2012.txt
+7,2012,paper,Hash-flow taint analysis of higher-order programs,Shuying Liang; Matthew Might,Papers,,plas2012.txt
+7,2012,paper,"Development of secured systems by mixing programs, specifications and proofs in an object-oriented programming environment: a case study within the FoCaLiZe environment",Damien Doligez; Mathieu Jaume; Renaud Rioboo,Papers,,plas2012.txt
+8,2013,session,Organizers,,,,plas2013.txt
+8,2013,talk,Organizing committee,Prasad Naldurg (organizer); Nikhil Swamy (organizer),Organizers,,plas2013.txt
+8,2013,session,Papers,,,,plas2013.txt
+8,2013,paper,Fault-tolerant non-interference: invited talk abstract,David Sands,Papers,,plas2013.txt
+8,2013,paper,Knowledge inference for optimizing secure multi-party computation,Aseem Rastogi; Piotr Mardziel; Michael Hicks; Matthew A. Hammer,Papers,,plas2013.txt
+8,2013,paper,Faceted execution of policy-agnostic programs,Thomas H. Austin; Jean Yang; Cormac Flanagan; Armando Solar-Lezama,Papers,,plas2013.txt
+8,2013,paper,Security completeness: towards noninterference in composed languages,Andreas Gampe; Jeffery von Ronne,Papers,,plas2013.txt
+8,2013,paper,Position paper: Sapper - a language for provable hardware policy enforcement,Xun Li; Vineeth Kashyap; Jason K. Oberg; Mohit Tiwari; Vasanth Ram Rajarathinam; Ryan Kastner; Timothy Sherwood; Ben Hardekopf; Frederic T. Chong,Papers,,plas2013.txt
+8,2013,paper,Type-based dependency analysis for javascript,Matthias Keil; Peter Thiemann,Papers,,plas2013.txt
+8,2013,paper,WEBLOG: a declarative language for secure web development,Timothy L. Hinrichs; Daniele Rossetti; Gabriele Petronella; V. N. Venkatakrishnan; A. Prasad Sistla; Lenore D. Zuck,Papers,,plas2013.txt
+8,2013,paper,GlassTube: a lightweight approach to web application integrity,Per A. Hallgren; Daniel T. Mauritzson; Andrei Sabelfeld,Papers,,plas2013.txt
+8,2013,paper,Position paper: the science of boxing,Martin Mariusz Lester,Papers,,plas2013.txt
+9,2014,session,Organizers,,,,plas2014.txt
+9,2014,talk,Organizing committee,Alejandro Russo (organizer); Omer Tripp (organizer),Organizers,,plas2014.txt
+9,2014,session,Papers,,,,plas2014.txt
+9,2014,paper,To Dream the Impossible Dream: Toward Security Analysis for JavaScript,Julian Dolby,Papers,,plas2014.txt
+9,2014,paper,You Sank My Battleship!: A Case Study in Secure Programming,Alley Stoughton; Andrew Johnson; Samuel Beller; Karishma Chadha; Dennis Chen; Kenneth Foner; Michael Zhivich,Papers,,plas2014.txt
+9,2014,paper,Generalizing Permissive-Upgrade in Dynamic Information Flow Analysis,Abhishek Bichhawat; Vineet Rajani; Deepak Garg; Christian Hammer,Papers,,plas2014.txt
+9,2014,demo,Building Secure Systems with LIO (Demo),Deian Stefan; David Mazières,Papers,,plas2014.txt
+9,2014,paper,A Language-Based Approach to Secure Quorum Replication,Lantian Zheng; Andrew C. Myers,Papers,,plas2014.txt
+9,2014,paper,Operational Semantics for Secure Interoperation,Adriaan Larmuseau; Marco Patrignani; Dave Clarke,Papers,,plas2014.txt
+9,2014,paper,Domain-Polymorphic Programming of Privacy-Preserving Applications,Dan Bogdanov; Peeter Laud; Jaak Randmets,Papers,,plas2014.txt
+9,2014,paper,Monitoring Reactive Systems with Dynamic Channels,Dante Zanarini; Mauro Jaskelioff,Papers,,plas2014.txt
+9,2014,demo,Paragon: Programming with Information Flow Control (Demo),Niklas Broberg; Bart van Delft; David Sands,Papers,,plas2014.txt
+10,2015,session,Organizers,,,,plas2015.txt
+10,2015,talk,Organizing committee,Michael Clarkson (organizer); Limin Jia (organizer),Organizers,,plas2015.txt
+10,2015,session,Papers,,,,plas2015.txt
+10,2015,paper,"Micro-Policies: Formally Verified, Tag-Based Security Monitors",Catalin Hritcu,Papers,,plas2015.txt
+10,2015,paper,Swapsies on the Internet: First Steps towards Reasoning about Risk and Trust in an Open World,Sophia Drossopoulou; James Noble; Mark S. Miller,Papers,,plas2015.txt
+10,2015,paper,Memory-safe Execution of C on a Java VM,Matthias Grimmer; Roland Schatz; Chris Seaton; Thomas Würthinger; Hanspeter Mössenböck,Papers,,plas2015.txt
+10,2015,paper,Dynamic Enforcement of Dynamic Policies,Pablo Buiras; Bart van Delft,Papers,,plas2015.txt
+10,2015,paper,Tierless Programming and Reasoning for Networks,Shriram Krishnamurthi,Papers,,plas2015.txt
+10,2015,paper,Short Paper: On High-Assurance Information-Flow-Secure Programming Languages,Toby C. Murray,Papers,,plas2015.txt
+10,2015,paper,Short Paper: The Meaning of Attack-Resistant Systems,Vijay Ganesh; Sebastian Banescu; Martín Ochoa,Papers,,plas2015.txt
+11,2016,session,Organizers,,,,plas2016.txt
+11,2016,talk,Organizing committee,Toby C. Murray (organizer); Deian Stefan (organizer),Organizers,,plas2016.txt
+11,2016,session,Papers,,,,plas2016.txt
+11,2016,paper,Flow: Abstract Interpretation of JavaScript for Type Checking and Beyond,Avik Chaudhuri,Papers,,plas2016.txt
+11,2016,paper,Static Detection of User-specified Security Vulnerabilities in Client-side JavaScript,Jens Nicolay; Valentijn Spruyt; Coen De Roover,Papers,,plas2016.txt
+11,2016,paper,On Formalizing Information-Flow Control Libraries,Marco Vassena; Alejandro Russo,Papers,,plas2016.txt
+11,2016,paper,Future-dependent Flow Policies with Prophetic Variables,Ximeng Li; Flemming Nielson; Hanne Riis Nielson,Papers,,plas2016.txt
+11,2016,paper,In-Depth Enforcement of Dynamic Integrity Taint Analysis,Sepehr Amir-Mohammadian; Christian Skalka,Papers,,plas2016.txt
+11,2016,paper,JSPChecker: Static Detection of Context-Sensitive Cross-Site Scripting Flaws in Legacy Web Applications,Antonín Steinhauser; François Gauthier,Papers,,plas2016.txt
+11,2016,paper,Short Paper: Rusty Types for Solid Safety,Sergio Benitez,Papers,,plas2016.txt
+11,2016,paper,Short Paper: Bounding Information Leakage Using Implication Graph,Ziyuan Meng,Papers,,plas2016.txt
+11,2016,paper,Short Paper: Dynamic leakage: A Need for a New Quantitative Information Flow Measure,Nataliia Bielova,Papers,,plas2016.txt
+11,2016,paper,Verified Secure Implementations for the HTTPS Ecosystem: Invited Talk,Cédric Fournet,Papers,,plas2016.txt
+11,2016,paper,Formal Verification of Smart Contracts: Short Paper,Karthikeyan Bhargavan; Antoine Delignat-Lavaud; Cédric Fournet; Anitha Gollamudi; Georges Gonthier; Nadim Kobeissi; Natalia Kulatova; Aseem Rastogi; Thomas Sibut-Pinote; Nikhil Swamy; Santiago Zanella-Béguelin,Papers,,plas2016.txt
+11,2016,paper,Automatic Trigger Generation for Rule-based Smart Homes,Chandrakana Nandi; Michael D. Ernst,Papers,,plas2016.txt
+11,2016,paper,Short Paper: Superhacks: Exploring and Preventing Vulnerabilities in Browser Binding Code,Fraser Brown,Papers,,plas2016.txt
+12,2017,session,Papers,,,,plas2017.txt
+12,2017,paper,Languages for Oblivious Computation,Michael Hicks,Papers,,plas2017.txt
+12,2017,paper,CFG Construction Soundness in Control-Flow Integrity,Gang Tan; Trent Jaeger,Papers,,plas2017.txt
+12,2017,paper,Using Precise Taint Tracking for Auto-sanitization,Tejas Saoji; Thomas H. Austin; Cormac Flanagan,Papers,,plas2017.txt
+12,2017,paper,Modular Synthesis of Heap Exploits,Dusan Repel; Johannes Kinder; Lorenzo Cavallaro,Papers,,plas2017.txt
+12,2017,paper,Compiler Optimizations with Retrofitting Transformations: Is there a Semantic Mismatch?,Jay P. Lim; Vinod Ganapathy; Santosh Nagarakatte,Papers,,plas2017.txt
+12,2017,paper,Short Paper: Towards Information Flow Reasoning about Real-World C Code,Samuel Grütter; Toby C. Murray,Papers,,plas2017.txt
+12,2017,paper,Annotated Multisemantics To Prove Non-Interference Analyses,Gurvan Cabon; Alan Schmitt,Papers,,plas2017.txt
+12,2017,paper,Design-time Quantification of Integrity in Cyber-physical Systems,Eric Rothstein Morris; Carlos G. Murguia; Martín Ochoa,Papers,,plas2017.txt
+12,2017,paper,Authorization Contracts,Stephen Chong,Papers,,plas2017.txt
+12,2017,paper,Encoding DCC in Haskell,Maximilian Algehed; Alejandro Russo,Papers,,plas2017.txt
+12,2017,paper,A Sequent Calculus for Counterfactual Reasoning,McKenna McCall; Lay Kuan Loh; Limin Jia,Papers,,plas2017.txt
+12,2017,paper,Simplicity: A New Language for Blockchains,Russell O'Connor,Papers,,plas2017.txt
+13,2018,session,Organizers,,,,plas2018.txt
+13,2018,talk,Organizing committee,Mário S. Alvim (organizer); Stéphanie Delaune (organizer),Organizers,,plas2018.txt
+13,2018,session,Papers,,,,plas2018.txt
+13,2018,paper,Formal Verification of Differential Privacy,Marco Gaboardi,Papers,,plas2018.txt
+13,2018,paper,Sensitivity Analysis of SQL Queries,Peeter Laud; Martin Pettai; Jaak Randmets,Papers,,plas2018.txt
+13,2018,paper,Geometric Noise for Locally Private Counting Queries,Lefki Kacem; Catuscia Palamidessi,Papers,,plas2018.txt
+13,2018,paper,Prudent Design Principles for Information Flow Control,Iulia Bastys; Frank Piessens; Andrei Sabelfeld,Papers,,plas2018.txt
+13,2018,paper,A Perspective on the Dependency Core Calculus,Maximilian Algehed,Papers,,plas2018.txt
+13,2018,paper,Securing Compilation Against Memory Probing,Frédéric Besson; Alexandre Dang; Thomas P. Jensen,Papers,,plas2018.txt
+13,2018,paper,"Network Verification: Successes, Challenges, and Opportunities",Nate Foster,Papers,,plas2018.txt
+13,2018,paper,Binary Similarity Detection Using Machine Learning,Noam Shalev; Nimrod Partush,Papers,,plas2018.txt
+13,2018,paper,Context-Sensitive Flow Graph and Projective Single Assignment Form for Resolving Context-Dependency of Binary Code,Tomonori Izumida; Akira Mori; Masatomo Hashimoto,Papers,,plas2018.txt
+14,2019,session,Organizers,,,,plas2019.txt
+14,2019,talk,Organizing committee,Piotr Mardziel (organizer); Niki Vazou (organizer),Organizers,,plas2019.txt
+14,2019,session,Papers,,,,plas2019.txt
+14,2019,paper,Are All Firewall Systems Equally Powerful?,Lorenzo Ceragioli; Pierpaolo Degano; Letterio Galletta,Papers,,plas2019.txt
+14,2019,paper,Unacceptable Behavior: Robust PDF Malware Detection Using Abstract Interpretation,Alexander Jordan; François Gauthier; Behnaz Hassanshahi; David Zhao,Papers,,plas2019.txt
+14,2019,paper,High-Level Cryptographic Abstractions,Christopher Kane; Bo Lin; Saksham Chand; Scott D. Stoller; Yanhong A. Liu,Papers,,plas2019.txt
+14,2019,paper,An Empirical Study of Information Flows in Real-World JavaScript,Cristian-Alexandru Staicu; Daniel Schoepe; Musard Balliu; Michael Pradel; Andrei Sabelfeld,Papers,,plas2019.txt
+14,2019,paper,Simple Noninterference by Normalization,Carlos Tomé Cortiñas; Nachiappan Valliappan,Papers,,plas2019.txt
+15,2020,session,Organizers,,,,plas2020.txt
+15,2020,talk,Organizing committee,Alley Stoughton (organizer); Marco Vassena (organizer),Organizers,,plas2020.txt
+15,2020,session,Papers,,,,plas2020.txt
+15,2020,paper,From Verified Compilation to Secure Compilation: a Semantic Approach,Sandrine Blazy,Papers,,plas2020.txt
+15,2020,paper,Short Paper: Secure Multiparty Logic Programming,Alisa Pankova; Joosep Jääger,Papers,,plas2020.txt
+15,2020,paper,Short Paper: Probabilistically Almost-Oblivious Computation,Ian Sweet; David Darais; Michael Hicks,Papers,,plas2020.txt
+15,2020,paper,Short Paper: Weak Runtime-Irrelevant Typing for Security,Matthías Páll Gissurarson; Agustín Mista,Papers,,plas2020.txt
+15,2020,paper,Short Paper: Modular Black-box Runtime Verification of Security Protocols,Kevin Morio; Dennis Jackson; Marco Vassena; Robert Künnemann,Papers,,plas2020.txt
+15,2020,paper,How APIs Are Both the Illness and the Cure: The Software Heterogeneity Problem in Modern Web Applications,Jean Yang,Papers,,plas2020.txt
+15,2020,paper,Automatic Discovery and Synthesis of Checksum Algorithms from Binary Data Samples,Lauren Labell; Jared Chandler; Kathleen Fisher,Papers,,plas2020.txt
+15,2020,paper,Short Paper: Blockcheck the Typechain,Sergio Benitez; Jonathan Cogan; Alejandro Russo,Papers,,plas2020.txt

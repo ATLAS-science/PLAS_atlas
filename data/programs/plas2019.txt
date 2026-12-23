@@ -1,0 +1,11 @@
+# PLAS 2019 (14th PLAS), held with CCS 2019
+# source: https://dblp.org/db/conf/ccs/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Piotr Mardziel {Piotr Mardziel Dblpcixbaaci} [organizer]; Niki Vazou {Niki Vazou Dblpafxbaecj} [organizer]
+@session Papers | 
+Are All Firewall Systems Equally Powerful? | Lorenzo Ceragioli {Lorenzo Ceragioli Dblpcdfxbffa}; Pierpaolo Degano {Pierpaolo Degano Dblpjaxbdee}; Letterio Galletta {Letterio Galletta Dblpaaxbaaed}
+Unacceptable Behavior: Robust PDF Malware Detection Using Abstract Interpretation | Alexander Jordan {Alexander Jordan Dblpbcbxcgda}; François Gauthier {François Gauthier Dblpgfxjgbcyb}; Behnaz Hassanshahi {Behnaz Hassanshahi Dblpbddxihea}; David Zhao {David Zhao Dblpijxfhbjyb}
+High-Level Cryptographic Abstractions | Christopher Kane {Christopher Kane Dblpbffxiajj}; Bo Lin {Bo Lin Dblpjhxddj}; Saksham Chand {Saksham Chand Dblpbicxbidg}; Scott D. Stoller {Scott D. Stoller Dblpajxghih}; Yanhong A. Liu {Yanhong A. Liu Dblpabxdjic}
+An Empirical Study of Information Flows in Real-World JavaScript | Cristian-Alexandru Staicu {Cristian-Alexandru Staicu Dblpbhjxigce}; Daniel Schoepe {Daniel Schoepe Dblpbeexihca}; Musard Balliu {Musard Balliu Dblpcfxhhjg}; Michael Pradel {Michael Pradel Dblpcfxcbii}; Andrei Sabelfeld {Andrei Sabelfeld Dblpsxandreisabelfeld}
+Simple Noninterference by Normalization | Carlos Tomé Cortiñas {Carlos Tomé Cortiñas Dblpcdbxfbeh}; Nachiappan Valliappan {Nachiappan Valliappan Dblpbddxfcfa}
